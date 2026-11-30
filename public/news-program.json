@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T18:39:01.687Z",
+  "generatedAt": "2026-11-30T02:59:24.303Z",
   "asOf": "2026-11-30",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 9,
-    "newsMemoryTotal": 942,
-    "considered": 1,
-    "adoptedCards": 0,
+    "fetchedToday": 15,
+    "newsMemoryTotal": 948,
+    "considered": 3,
+    "adoptedCards": 2,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-11-29T18:39:01.687Z"
+      "fetchedAt": "2026-11-30T02:59:24.303Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 71,
-      "added": 0,
-      "fetchedAt": "2026-11-29T18:39:01.687Z"
+      "read": 74,
+      "added": 3,
+      "fetchedAt": "2026-11-30T02:59:24.303Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-11-29T18:39:01.687Z"
+      "fetchedAt": "2026-11-30T02:59:24.303Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-11-29T18:39:01.687Z"
+      "added": 3,
+      "fetchedAt": "2026-11-30T02:59:24.303Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-11-29T18:39:01.687Z",
+      "fetchedAt": "2026-11-30T02:59:24.303Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,7 +94,59 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [],
-  "summary": [],
+  "cards": [
+    {
+      "id": "e56813556b40d7b74d1ba98bc77ca39db98a1787bbff60a63c5de089f95afb22",
+      "category": "金融政策・市場",
+      "title": "日本銀行の植田総裁が名古屋での経済界代表者との懇談において挨拶を行った。",
+      "summary": "日本銀行総裁による最近の金融経済情勢と金融政策運営に関する挨拶が公表された。",
+      "whatHappened": "日本銀行の植田総裁が名古屋での経済界代表者との懇談において挨拶を行った。",
+      "whatChanged": "日本銀行総裁による最近の金融経済情勢と金融政策運営に関する挨拶が公表された。",
+      "relatedThemes": [
+        "日本銀行",
+        "金融政策"
+      ],
+      "status": "NEW",
+      "source": "日本銀行",
+      "publishedAt": "2026-11-30T01:05:00.000Z",
+      "firstSeenAt": "2026-11-30T02:59:24.303Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
+          "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+          "source": "日本銀行"
+        }
+      ]
+    },
+    {
+      "id": "28531cf84e05ff9459a116342ed6e3e3866900ca0d71a14cc1e0ca3dcae8f834",
+      "category": "財政・国債",
+      "title": "財務省が2年利付国債（第491回）の入札発行を実施し、その概要を通知した。",
+      "summary": "第491回2年利付国債の発行予定額（2兆8,000億円程度）や入札スケジュールが示された。",
+      "whatHappened": "財務省が2年利付国債（第491回）の入札発行を実施し、その概要を通知した。",
+      "whatChanged": "第491回2年利付国債の発行予定額（2兆8,000億円程度）や入札スケジュールが示された。",
+      "relatedThemes": [
+        "国債",
+        "財務省"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-11-30T01:30:00.000Z",
+      "firstSeenAt": "2026-11-30T02:59:24.303Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "2年利付国債（第491回）の入札発行（令和8年11月30日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm",
+          "source": "財務省"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "日本銀行総裁による最近の金融経済情勢と金融政策運営に関する挨拶が公表された。",
+    "第491回2年利付国債の発行予定額（2兆8,000億円程度）や入札スケジュールが示された。"
+  ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
