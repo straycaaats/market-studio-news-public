@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T03:33:07.575Z",
-  "asOf": "2026-11-30",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-11-30T21:56:12.636Z",
+  "asOf": "2026-12-01",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 15,
-    "newsMemoryTotal": 948,
+    "fetchedToday": 9,
+    "newsMemoryTotal": 957,
     "considered": 3,
-    "adoptedCards": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-11-30T03:33:07.575Z"
+      "fetchedAt": "2026-11-30T21:56:12.636Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 0,
-      "added": 0,
-      "fetchedAt": "2026-11-30T03:33:07.575Z"
+      "read": 75,
+      "added": 1,
+      "fetchedAt": "2026-11-30T21:56:12.636Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-11-30T03:33:07.575Z"
+      "added": 5,
+      "fetchedAt": "2026-11-30T21:56:12.636Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-11-30T03:33:07.575Z"
+      "added": 3,
+      "fetchedAt": "2026-11-30T21:56:12.636Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-11-30T03:33:07.575Z",
+      "fetchedAt": "2026-11-30T21:56:12.636Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,64 +89,38 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
-    "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "used": false,
+    "model": "gemini-2.0-flash",
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 404"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 404",
   "cards": [
     {
-      "id": "e56813556b40d7b74d1ba98bc77ca39db98a1787bbff60a63c5de089f95afb22",
-      "category": "金融政策・市場",
-      "title": "日本銀行の植田総裁が名古屋での経済界代表者との懇談において挨拶を行った。",
-      "summary": "日本銀行総裁による最近の金融経済情勢と金融政策運営に関する挨拶が行われた。",
-      "whatHappened": "日本銀行の植田総裁が名古屋での経済界代表者との懇談において挨拶を行った。",
-      "whatChanged": "日本銀行総裁による最近の金融経済情勢と金融政策運営に関する挨拶が行われた。",
-      "relatedThemes": [
-        "金融政策",
-        "日本銀行"
-      ],
-      "status": "NEW",
-      "source": "日本銀行",
-      "publishedAt": "2026-11-30T01:05:00.000Z",
-      "firstSeenAt": "2026-11-30T02:59:24.303Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
-          "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
-          "source": "日本銀行"
-        }
-      ]
-    },
-    {
-      "id": "28531cf84e05ff9459a116342ed6e3e3866900ca0d71a14cc1e0ca3dcae8f834",
+      "id": "8592bbd23e6e02e9ddc2989bb1a87c50510e47e68a37da5a03e35f60ebd89b71",
       "category": "財政・国債",
-      "title": "財務省が第491回2年利付国債の入札発行を実施した。",
-      "summary": "2年利付国債（第491回）の入札実施に関する通知が行われた。",
-      "whatHappened": "財務省が第491回2年利付国債の入札発行を実施した。",
-      "whatChanged": "2年利付国債（第491回）の入札実施に関する通知が行われた。",
+      "title": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
+      "summary": "X ポスト --> 2年利付国債（第491回）の第Ⅱ非価格競争入札結果 令和8年11月30日 財務省 本日、2年利付国債（第491回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
+      "whatHappened": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
+      "whatChanged": "X ポスト --> 2年利付国債（第491回）の第Ⅱ非価格競争入札結果 令和8年11月30日 財務省 本日、2年利付国債（第491回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
       "relatedThemes": [
-        "国債",
-        "財務省"
+        "国債・円相場"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-11-30T01:30:00.000Z",
-      "firstSeenAt": "2026-11-30T02:59:24.303Z",
+      "publishedAt": "2026-11-30T06:15:00.000Z",
+      "firstSeenAt": "2026-11-30T21:56:12.636Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "2年利付国債（第491回）の入札発行（令和8年11月30日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm",
+          "title": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130a.htm",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "日本銀行総裁による最近の金融経済情勢と金融政策運営に関する挨拶が行われた。",
-    "2年利付国債（第491回）の入札実施に関する通知が行われた。"
+    "X ポスト --> 2年利付国債（第491回）の第Ⅱ非価格競争入札結果 令和8年11月30日 財務省 本日、2年利付国債（第491回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
