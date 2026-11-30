@@ -2,13 +2,8 @@ name: Update 60-second news
 
 on:
   schedule:
-    # GitHubの定期実行は遅延することがあるため、混雑しやすい毎時00分を避け、
-    # 朝夕それぞれ予備実行を置く。同じ記事はNEWS MEMORY側で重複保存しない。
-    - cron: '55 21 * * *' # 06:55 JST（朝の本実行）
-    - cron: '25 22 * * *' # 07:25 JST（朝の未更新回収）
-    - cron: '55 8 * * *'  # 17:55 JST（夕方の本実行）
-    - cron: '25 9 * * *'  # 18:25 JST（夕方の未更新回収）
-    - cron: '5 10 * * *'  # 19:05 JST（夕方の最終回収）
+    - cron: '0 22 * * *' # 07:00 JST
+    - cron: '0 9 * * *' # 18:00 JST
   workflow_dispatch:
 
 permissions:
@@ -23,14 +18,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -38,19 +30,29 @@ jobs:
       - run: npm run update
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_MODEL: gemini-2.0-flash
       - name: Preserve NEWS MEMORY
         run: |
           git config user.name "market-studio-news-bot"
           git config user.email "market-studio-news-bot@users.noreply.github.com"
           git add data/news-memory.json public/news-program.json public/status.json
           git diff --cached --quiet || git commit -m "news: update $(date -u +%FT%TZ)"
-          git pull --rebase origin main
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      # deploy-pages may fail transiently while fetching the artifact
+      # ("No artifacts named github-pages were found" even when it exists).
+      # Retry the deployment once after a short wait in that case.
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
