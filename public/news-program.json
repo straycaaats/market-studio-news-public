@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T21:56:12.636Z",
+  "generatedAt": "2026-12-01T10:16:41.174Z",
   "asOf": "2026-12-01",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 9,
-    "newsMemoryTotal": 957,
-    "considered": 3,
-    "adoptedCards": 1,
+    "fetchedToday": 25,
+    "newsMemoryTotal": 973,
+    "considered": 4,
+    "adoptedCards": 3,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-11-30T21:56:12.636Z"
+      "fetchedAt": "2026-12-01T10:16:41.174Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 75,
-      "added": 1,
-      "fetchedAt": "2026-11-30T21:56:12.636Z"
+      "read": 67,
+      "added": 4,
+      "fetchedAt": "2026-12-01T10:16:41.174Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 5,
-      "fetchedAt": "2026-11-30T21:56:12.636Z"
+      "added": 0,
+      "fetchedAt": "2026-12-01T10:16:41.174Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 3,
-      "fetchedAt": "2026-11-30T21:56:12.636Z"
+      "added": 12,
+      "fetchedAt": "2026-12-01T10:16:41.174Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-11-30T21:56:12.636Z",
+      "fetchedAt": "2026-12-01T10:16:41.174Z",
       "error": "HTTP 403"
     }
   ],
@@ -96,31 +96,77 @@
   "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 404",
   "cards": [
     {
-      "id": "8592bbd23e6e02e9ddc2989bb1a87c50510e47e68a37da5a03e35f60ebd89b71",
+      "id": "87c9853cf6073aad6e20481b152cda92f1f141617823c9e0f7a0b7cc7e436d22",
       "category": "財政・国債",
-      "title": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
-      "summary": "X ポスト --> 2年利付国債（第491回）の第Ⅱ非価格競争入札結果 令和8年11月30日 財務省 本日、2年利付国債（第491回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
-      "whatHappened": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
-      "whatChanged": "X ポスト --> 2年利付国債（第491回）の第Ⅱ非価格競争入札結果 令和8年11月30日 財務省 本日、2年利付国債（第491回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
+      "summary": "来年度の税制改正で焦点になっていた非上場株の相続税評価の見直しについて自民党の小野寺税調会長は結論を見送ると表明しました。",
+      "whatHappened": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
+      "whatChanged": "来年度の税制改正で焦点になっていた非上場株の相続税評価の見直しについて自民党の小野寺税調会長は結論を見送ると表明しました。",
       "relatedThemes": [
-        "国債・円相場"
+        "銀行・保険"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-11-30T06:15:00.000Z",
-      "firstSeenAt": "2026-11-30T21:56:12.636Z",
+      "publishedAt": "2026-12-01T09:05:00.000Z",
+      "firstSeenAt": "2026-12-01T10:16:41.174Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130a.htm",
+          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261201.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "5da172186461bc8da3f936bb9517ad295d753bacae05fb0d9f4f99f58aeab89d",
+      "category": "金融政策・市場",
+      "title": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
+      "summary": "交換上限額は変更なく、100億米ドルです。",
+      "whatHappened": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
+      "whatChanged": "交換上限額は変更なく、100億米ドルです。",
+      "relatedThemes": [
+        "銀行・保険"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "firstSeenAt": "2026-12-01T10:16:41.174Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
+          "url": "https://www.mof.go.jp/policy/international_policy/financial_cooperation_in_asia/bsa/Pressrelease/20261127202604.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "8fa1e4dc25564b659244e7744fcfab6ae9cbc944858d783e068a4c52e9d702a0",
+      "category": "政策・公式発表",
+      "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
+      "summary": "X ポスト 令和 8 年 12 月 1 日（火）、片山財務大臣は、 ASEAN ＋３マクロ経済リサーチオフィス（ AMRO ）の対日年次協議に際し、渡部 AMRO 事務局長兼 CEO と面会し、日本経済の見通しや経済政策等について、意見交換を行いました。",
+      "whatHappened": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
+      "whatChanged": "X ポスト 令和 8 年 12 月 1 日（火）、片山財務大臣は、 ASEAN ＋３マクロ経済リサーチオフィス（ AMRO ）の対日年次協議に際し、渡部 AMRO 事務局長兼 CEO と面会し、日本経済の見通しや経済政策等について、意見交換を行いました。",
+      "relatedThemes": [],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "firstSeenAt": "2026-12-01T10:16:41.174Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "X ポスト --> 2年利付国債（第491回）の第Ⅱ非価格競争入札結果 令和8年11月30日 財務省 本日、2年利付国債（第491回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。"
+    "来年度の税制改正で焦点になっていた非上場株の相続税評価の見直しについて自民党の小野寺税調会長は結論を見送ると表明しました。",
+    "交換上限額は変更なく、100億米ドルです。",
+    "X ポスト 令和 8 年 12 月 1 日（火）、片山財務大臣は、 ASEAN ＋３マクロ経済リサーチオフィス（ AMRO ）の対日年次協議に際し、渡部 AMRO 事務局長兼 CEO と面会し、日本経済の見通しや経済政策等について、意見交換を行いました。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
