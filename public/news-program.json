@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T10:16:41.174Z",
-  "asOf": "2026-12-01",
+  "generatedAt": "2026-12-02T06:31:18.629Z",
+  "asOf": "2026-12-02",
   "edition": "EVENING",
   "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 25,
-    "newsMemoryTotal": 973,
-    "considered": 4,
-    "adoptedCards": 3,
+    "fetchedToday": 8,
+    "newsMemoryTotal": 981,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-01T10:16:41.174Z"
+      "fetchedAt": "2026-12-02T06:31:18.629Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 67,
-      "added": 4,
-      "fetchedAt": "2026-12-01T10:16:41.174Z"
+      "read": 69,
+      "added": 2,
+      "fetchedAt": "2026-12-02T06:31:18.629Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-01T10:16:41.174Z"
+      "added": 3,
+      "fetchedAt": "2026-12-02T06:31:18.629Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 12,
-      "fetchedAt": "2026-12-01T10:16:41.174Z"
+      "added": 3,
+      "fetchedAt": "2026-12-02T06:31:18.629Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-01T10:16:41.174Z",
+      "fetchedAt": "2026-12-02T06:31:18.629Z",
       "error": "HTTP 403"
     }
   ],
@@ -96,77 +96,33 @@
   "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 404",
   "cards": [
     {
-      "id": "87c9853cf6073aad6e20481b152cda92f1f141617823c9e0f7a0b7cc7e436d22",
-      "category": "財政・国債",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
-      "summary": "来年度の税制改正で焦点になっていた非上場株の相続税評価の見直しについて自民党の小野寺税調会長は結論を見送ると表明しました。",
-      "whatHappened": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
-      "whatChanged": "来年度の税制改正で焦点になっていた非上場株の相続税評価の見直しについて自民党の小野寺税調会長は結論を見送ると表明しました。",
+      "id": "102a64326dc1ff65a59d38060a0e94091cd02cdb54412cae628ba494faa66a00",
+      "category": "産業・エネルギー",
+      "title": "財政資金対民間収支（令和8年11月中実績）の概要",
+      "summary": "X ポスト 令和8年12月2日 財務省 財政資金対民間収支（令和8年11月中実績）の概要 令和8年11月は、普通交付税の交付等がある一方で、消費税・法人税等の受入があり、また、国債等が受入超過であったことから、総収支尻は、8.9兆円の受入超過（前年同月比1.9兆円の受入超過幅の減少)。",
+      "whatHappened": "財政資金対民間収支（令和8年11月中実績）の概要",
+      "whatChanged": "X ポスト 令和8年12月2日 財務省 財政資金対民間収支（令和8年11月中実績）の概要 令和8年11月は、普通交付税の交付等がある一方で、消費税・法人税等の受入があり、また、国債等が受入超過であったことから、総収支尻は、8.9兆円の受入超過（前年同月比1.9兆円の受入超過幅の減少)。",
       "relatedThemes": [
-        "銀行・保険"
+        "銀行・保険",
+        "小売・消費",
+        "輸出・製造業"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-01T09:05:00.000Z",
-      "firstSeenAt": "2026-12-01T10:16:41.174Z",
+      "publishedAt": "2026-12-02T06:00:00.000Z",
+      "firstSeenAt": "2026-12-02T06:31:18.629Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261201.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "5da172186461bc8da3f936bb9517ad295d753bacae05fb0d9f4f99f58aeab89d",
-      "category": "金融政策・市場",
-      "title": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
-      "summary": "交換上限額は変更なく、100億米ドルです。",
-      "whatHappened": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
-      "whatChanged": "交換上限額は変更なく、100億米ドルです。",
-      "relatedThemes": [
-        "銀行・保険"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-01T05:00:00.000Z",
-      "firstSeenAt": "2026-12-01T10:16:41.174Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
-          "url": "https://www.mof.go.jp/policy/international_policy/financial_cooperation_in_asia/bsa/Pressrelease/20261127202604.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "8fa1e4dc25564b659244e7744fcfab6ae9cbc944858d783e068a4c52e9d702a0",
-      "category": "政策・公式発表",
-      "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
-      "summary": "X ポスト 令和 8 年 12 月 1 日（火）、片山財務大臣は、 ASEAN ＋３マクロ経済リサーチオフィス（ AMRO ）の対日年次協議に際し、渡部 AMRO 事務局長兼 CEO と面会し、日本経済の見通しや経済政策等について、意見交換を行いました。",
-      "whatHappened": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
-      "whatChanged": "X ポスト 令和 8 年 12 月 1 日（火）、片山財務大臣は、 ASEAN ＋３マクロ経済リサーチオフィス（ AMRO ）の対日年次協議に際し、渡部 AMRO 事務局長兼 CEO と面会し、日本経済の見通しや経済政策等について、意見交換を行いました。",
-      "relatedThemes": [],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "firstSeenAt": "2026-12-01T10:16:41.174Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
-          "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html",
+          "title": "財政資金対民間収支（令和8年11月中実績）の概要",
+          "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "来年度の税制改正で焦点になっていた非上場株の相続税評価の見直しについて自民党の小野寺税調会長は結論を見送ると表明しました。",
-    "交換上限額は変更なく、100億米ドルです。",
-    "X ポスト 令和 8 年 12 月 1 日（火）、片山財務大臣は、 ASEAN ＋３マクロ経済リサーチオフィス（ AMRO ）の対日年次協議に際し、渡部 AMRO 事務局長兼 CEO と面会し、日本経済の見通しや経済政策等について、意見交換を行いました。"
+    "X ポスト 令和8年12月2日 財務省 財政資金対民間収支（令和8年11月中実績）の概要 令和8年11月は、普通交付税の交付等がある一方で、消費税・法人税等の受入があり、また、国債等が受入超過であったことから、総収支尻は、8.9兆円の受入超過（前年同月比1.9兆円の受入超過幅の減少)。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
