@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T18:56:52.314Z",
+  "generatedAt": "2026-12-05T03:10:18.437Z",
   "asOf": "2026-12-05",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
     "fetchedToday": 0,
     "newsMemoryTotal": 1021,
-    "considered": 11,
-    "adoptedCards": 6,
+    "considered": 1,
+    "adoptedCards": 0,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-04T18:56:52.314Z"
+      "fetchedAt": "2026-12-05T03:10:18.437Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 66,
       "added": 0,
-      "fetchedAt": "2026-12-04T18:56:52.314Z"
+      "fetchedAt": "2026-12-05T03:10:18.437Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-04T18:56:52.314Z"
+      "fetchedAt": "2026-12-05T03:10:18.437Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-04T18:56:52.314Z"
+      "fetchedAt": "2026-12-05T03:10:18.437Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-04T18:56:52.314Z",
+      "fetchedAt": "2026-12-05T03:10:18.437Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,162 +89,12 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": false,
+    "used": true,
     "model": "gemini-3.5-flash-lite",
-    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
+    "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
-  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
-  "cards": [
-    {
-      "id": "9b3c368b6663a68374fb31484fa78a995f5dbbf69e5a3f4b109ee32d1b38fb46",
-      "category": "金融政策・市場",
-      "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
-      "summary": "X ポスト 令和8年12月4日 財務省 外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類） 「外国為替及び外国貿易法の一部を改正する法律」による改正後の外国為替及び外国貿易法（以下「外為法」という。",
-      "whatHappened": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
-      "whatChanged": "X ポスト 令和8年12月4日 財務省 外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類） 「外国為替及び外国貿易法の一部を改正する法律」による改正後の外国為替及び外国貿易法（以下「外為法」という。",
-      "relatedThemes": [
-        "輸出・製造業",
-        "国債・円相場"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-04T06:00:00.000Z",
-      "firstSeenAt": "2026-12-04T10:01:14.041Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
-          "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "d145418195dcc2d0100e08f80109f868197a3852f39786a881f7d85886dcfb94",
-      "category": "財政・国債",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
-      "summary": "X ポスト 【冒頭発言】 今日の閣議で「令和９年度予算編成の基本方針」が決定されまして、閣議において、総理から、「責任ある積極財政元年」にふさわしいものとなるよう、この方針に基づいて、「強い経済」の実現と「財政の持続可能性」の確保を両立させた予算編成を行うとともに、その取組を分かりやすく示して発信す",
-      "whatHappened": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
-      "whatChanged": "X ポスト 【冒頭発言】 今日の閣議で「令和９年度予算編成の基本方針」が決定されまして、閣議において、総理から、「責任ある積極財政元年」にふさわしいものとなるよう、この方針に基づいて、「強い経済」の実現と「財政の持続可能性」の確保を両立させた予算編成を行うとともに、その取組を分かりやすく示して発信す",
-      "relatedThemes": [
-        "小売・消費",
-        "国債・円相場"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-04T09:00:00.000Z",
-      "firstSeenAt": "2026-12-04T10:01:14.041Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "31c7cb92c1bae3cecccb3653f93b7e20d6968a8c332e414fab05b3818ca972ea",
-      "category": "財政・国債",
-      "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
-      "summary": "X ポスト 第１ 財政資金対民間収支 令和8年度第2・四半期の財政資金対民間収支は、33兆9,526億円の受取超過であって、前年同期（23兆5,186億円の受取超過）に比べ、10兆4,341億円受取超過額が増加した。",
-      "whatHappened": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
-      "whatChanged": "X ポスト 第１ 財政資金対民間収支 令和8年度第2・四半期の財政資金対民間収支は、33兆9,526億円の受取超過であって、前年同期（23兆5,186億円の受取超過）に比べ、10兆4,341億円受取超過額が増加した。",
-      "relatedThemes": [
-        "銀行・保険",
-        "輸出・製造業",
-        "国債・円相場"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-04T07:01:00.000Z",
-      "firstSeenAt": "2026-12-04T10:01:14.041Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
-          "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "41cbb18a5105fe531c82c2b5fcea9a30b0eddcf97d96e7dbf4ee4572399708d0",
-      "category": "財政・国債",
-      "title": "令和8年度第2・四半期予算使用の状況の概要",
-      "summary": "一般会計 （単位：億円 単位未満切捨） 歳 入 予算額 (A ) 第2・四半期に 国に収納された 金額（Ｂ） 歳入予算額に 対する収入割合 （Ｂ／Ａ） 第2・四半期 までの累計 （Ｃ） 歳入予算額に 対する収入割合 （Ｃ／Ａ） 歳入 1,254,227 293,336 （前年同期 14.3%） 23",
-      "whatHappened": "令和8年度第2・四半期予算使用の状況の概要",
-      "whatChanged": "一般会計 （単位：億円 単位未満切捨） 歳 入 予算額 (A ) 第2・四半期に 国に収納された 金額（Ｂ） 歳入予算額に 対する収入割合 （Ｂ／Ａ） 第2・四半期 までの累計 （Ｃ） 歳入予算額に 対する収入割合 （Ｃ／Ａ） 歳入 1,254,227 293,336 （前年同期 14.3%） 23",
-      "relatedThemes": [
-        "国債・円相場"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-04T07:00:00.000Z",
-      "firstSeenAt": "2026-12-04T10:01:14.041Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和8年度第2・四半期予算使用の状況の概要",
-          "url": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "a18b99f79f99ea3b8d3ebaee08030b41189276fc16107255fdc1d6ec086d6e61",
-      "category": "財政・国債",
-      "title": "国債投資家懇談会（第101回）議事要旨",
-      "summary": "・流動性供給入札については、本年10月から一部ゾーンの発行額を変更したところであり、変更後の市場動向やオフ・ザ・ラン銘柄の需給等を踏まえて検討していく。",
-      "whatHappened": "国債投資家懇談会（第101回）議事要旨",
-      "whatChanged": "・流動性供給入札については、本年10月から一部ゾーンの発行額を変更したところであり、変更後の市場動向やオフ・ザ・ラン銘柄の需給等を踏まえて検討していく。",
-      "relatedThemes": [
-        "銀行・保険",
-        "不動産",
-        "小売・消費"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "firstSeenAt": "2026-12-04T10:01:14.041Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国債投資家懇談会（第101回）議事要旨",
-          "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "4865fc0a1bdde2ff333aaa590e6e6162a833151b270d092aeb54e52bedae2858",
-      "category": "財政・国債",
-      "title": "国債整理基金による買入消却に係る国債の買入れのための入札（令和8年12月4日）",
-      "summary": "5． 応募額一口の金額 1億円又はその整数倍 6． 買入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月4日 午前11時30分 8． 買入決定通知日 令和8年12月4日 本日午後2時30分より、国債市場特別参加者を対象として、上記買入消却入札等の結果に基づき、追加買入消却入札を実",
-      "whatHappened": "国債整理基金による買入消却に係る国債の買入れのための入札（令和8年12月4日）",
-      "whatChanged": "5． 応募額一口の金額 1億円又はその整数倍 6． 買入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月4日 午前11時30分 8． 買入決定通知日 令和8年12月4日 本日午後2時30分より、国債市場特別参加者を対象として、上記買入消却入札等の結果に基づき、追加買入消却入札を実",
-      "relatedThemes": [
-        "小売・消費",
-        "国債・円相場"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-04T01:10:00.000Z",
-      "firstSeenAt": "2026-12-04T10:01:14.041Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国債整理基金による買入消却に係る国債の買入れのための入札（令和8年12月4日）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/offer419.htm",
-          "source": "財務省"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "X ポスト 令和8年12月4日 財務省 外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類） 「外国為替及び外国貿易法の一部を改正する法律」による改正後の外国為替及び外国貿易法（以下「外為法」という。",
-    "X ポスト 【冒頭発言】 今日の閣議で「令和９年度予算編成の基本方針」が決定されまして、閣議において、総理から、「責任ある積極財政元年」にふさわしいものとなるよう、この方針に基づいて、「強い経済」の実現と「財政の持続可能性」の確保を両立させた予算編成を行うとともに、その取組を分かりやすく示して発信す",
-    "X ポスト 第１ 財政資金対民間収支 令和8年度第2・四半期の財政資金対民間収支は、33兆9,526億円の受取超過であって、前年同期（23兆5,186億円の受取超過）に比べ、10兆4,341億円受取超過額が増加した。"
-  ],
+  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
