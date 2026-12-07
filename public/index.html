@@ -1,14 +1,56 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>マーケットスタジオ | MARKET STUDIO</title><style>body{margin:0;background:linear-gradient(#dff1ff,#f8fbff);color:#0a3158;font-family:system-ui,sans-serif}.wrap{max-width:720px;margin:auto;padding:24px}header{background:#0b355c;color:white;border-radius:24px;padding:28px}header a{color:#bfe0ff}article{background:white;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 8px 26px #0b355c18}h1{margin:0 0 12px}h2{font-size:1.25rem;margin:0 0 6px}p{line-height:1.75}a{color:#0674cc;font-weight:700}footer{font-size:.85rem;color:#567;line-height:1.7}table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}th,td{border-bottom:1px solid #dcebf7;padding:6px 4px;text-align:right}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{color:#0b355c}.up{color:#c0392b;font-weight:700}.down{color:#2471a3;font-weight:700}.tag{display:inline-block;background:#eaf4fd;border-radius:999px;padding:2px 10px;font-size:.8rem;margin:2px 2px 2px 0}ul{line-height:1.9;padding-left:1.2em}small{color:#567}audio{width:100%;margin:6px 0}.ep{border-top:1px solid #dcebf7;padding:10px 0}.ep.isread .eptitle{color:#789}.readbtn{background:#0b355c;color:#fff;border:0;border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer;margin-top:6px}.readbtn.off{background:#eaf4fd;color:#0b355c}</style><div class="wrap"><header><small>MARKET STUDIO</small><h1>マーケットスタジオ</h1><p>日経225の値動きから、人間では拾いきれない「いつもと違う動き」と「曜日×時間帯のクセ」を見つける観測所です。データは毎営業日の引け後に自動で積み上がります。</p><p><a href="warehouse.html">全組み合わせ倉庫（曜日×時間帯・条件別の全セル検索）へ</a></p><small id="updated"></small></header>
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>マーケットスタジオ | MARKET STUDIO</title><style>
+body{margin:0;background:linear-gradient(#dff1ff,#f8fbff);color:#0a3158;font-family:system-ui,sans-serif}
+.wrap{max-width:720px;margin:auto;padding:16px}
+header{background:#0b355c;color:white;border-radius:24px;padding:22px}
+header a{color:#bfe0ff;font-weight:700}
+nav{margin-top:10px;font-size:.9rem;line-height:2}
+nav a{margin-right:12px}
+article{background:white;border-radius:22px;padding:20px;margin:14px 0;box-shadow:0 8px 26px #0b355c18}
+h1{margin:0 0 10px;font-size:1.6rem}
+h2{font-size:1.2rem;margin:0 0 6px}
+p{line-height:1.75}
+a{color:#0674cc;font-weight:700}
+footer{font-size:.85rem;color:#567;line-height:1.7;padding:0 4px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:10px 0}
+th,td{border-bottom:1px solid #dcebf7;padding:6px 3px;text-align:right}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:#0b355c}
+.up{color:#c0392b;font-weight:700}.down{color:#2471a3;font-weight:700}
+.tag{display:inline-block;background:#eaf4fd;border-radius:999px;padding:2px 10px;font-size:.8rem;margin:2px 2px 2px 0}
+ul{line-height:1.9;padding-left:1.2em}
+small{color:#567}
+audio{width:100%;margin:6px 0}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.tile{background:white;border-radius:18px;padding:14px;box-shadow:0 8px 26px #0b355c18}
+.tile.wide{grid-column:1/-1}
+.tile .k{font-size:.78rem;color:#567}
+.tile .v{font-size:1.45rem;font-weight:800;line-height:1.3}
+.tile .s{font-size:.85rem;line-height:1.5}
+.ep{border-top:1px solid #dcebf7;padding:10px 0}
+.ep.isread .eptitle{color:#789}
+.readbtn{background:#0b355c;color:#fff;border:0;border-radius:999px;padding:8px 16px;font-size:.9rem;cursor:pointer;margin-top:6px;min-height:40px}
+.readbtn.off{background:#eaf4fd;color:#0b355c}
+@media (max-width:480px){
+ .wrap{padding:10px}
+ header{padding:18px}
+ article{padding:16px}
+ table{font-size:.82rem}
+ th,td{padding:5px 2px}
+ h1{font-size:1.4rem}
+}
+</style><div class="wrap"><header><small>MARKET STUDIO</small><h1>マーケットスタジオ</h1><p>日経225の値動きから「いつもと違う動き」と「曜日×時間帯のクセ」を見つける観測所です。データは毎営業日の引け後に自動で積み上がります。</p><nav><a href="#ranking">不自然さ</a><a href="#condrank">条件ランキング</a><a href="#radio">ラジオ</a><a href="warehouse.html">全組み合わせ倉庫</a></nav><small id="updated"></small></header>
 
-<article><h2>不自然さランキング</h2><div id="ranking">読み込み中…</div></article>
+<div class="tiles" id="summary"><div class="tile wide"><div class="k">今日の要点</div><div class="s">読み込み中…</div></div></div>
+
+<article id="ranking"><h2>不自然さランキング</h2><div id="ranking-body">読み込み中…</div></article>
+
+<article id="condrank"><h2>条件ランキング（最新の再計算）</h2><p><small>条件ごとに、勝率の高いセルを最新のデータで並べ直したものです。データが貯まり再計算されるたびに顔ぶれが変わります。</small></p><div id="condrank-body">読み込み中…</div></article>
 
 <article><h2>曜日×時間帯のクセ（強い再現性トップ10）</h2><div id="patterns">読み込み中…</div></article>
 
-<article><h2>条件ランキング（最新の再計算）</h2><p><small>条件ごとに、勝率の高いセルを最新のデータで並べ直したものです。データが貯まり再計算されるたびに顔ぶれが変わります。</small></p><div id="condrank">読み込み中…</div></article>
-
 <article><h2>条件の追試（前方検証）</h2><div id="watch">読み込み中…</div></article>
 
-<article><h2>ニュースラジオ「歩きながら聞く昨日の経済ニュース」</h2><div id="podcast">読み込み中…</div></article>
+<article id="radio"><h2>ニュースラジオ「歩きながら聞く昨日の経済ニュース」</h2><div id="podcast">読み込み中…</div></article>
 
 <article><h2>データの蓄積状況</h2><div id="stats">読み込み中…</div></article>
 
@@ -18,14 +60,15 @@ const fmt=(v,d=2)=>(v>0?'+':'')+Number(v).toFixed(d)+'%';
 const cls=v=>v>0?'up':(v<0?'down':'');
 async function J(p){const r=await fetch(p);if(!r.ok)throw new Error(p);return r.json();}
 function dirWin(mean,winUp){return mean>=0?winUp:100-winUp;}
+const S={};
 (async()=>{
  try{
-  const rk=await J('studio/ranking.json');
+  const rk=await J('studio/ranking.json'); S.rk=rk;
   document.getElementById('updated').textContent='不自然さランキング：'+rk.date+' 時点';
   let h='<p>その銘柄の「いつも」と違う動きの点数化です。アラート基準（不自然度'+rk.alert_threshold.toFixed(1)+'以上）への該当は <strong>'+rk.alerts+'件</strong>でした。</p><table><tr><th>#</th><th>銘柄</th><th>不自然度</th><th>当日</th></tr>';
   rk.rows.slice(0,10).forEach(r=>{h+='<tr><td>'+r.rank+'</td><td>'+r.name+'（'+r.code+'）</td><td>'+r.score.toFixed(1)+'</td><td class="'+cls(r.day_pct)+'">'+fmt(r.day_pct,1)+'</td></tr>';});
-  document.getElementById('ranking').innerHTML=h+'</table><p><small>不自然度は値動き・出来高・市場との乖離・クセからの逸脱・窓（ギャップ）の5信号の合計です。</small></p>';
- }catch(e){document.getElementById('ranking').textContent='読み込めませんでした';}
+  document.getElementById('ranking-body').innerHTML=h+'</table><p><small>不自然度は値動き・出来高・市場との乖離・クセからの逸脱・窓（ギャップ）の5信号の合計です。</small></p>';
+ }catch(e){document.getElementById('ranking-body').textContent='読み込めませんでした';}
  try{
   const pt=await J('studio/patterns.json');
   let h='<p><small>'+pt.date+' 集計。セル'+pt.cells.toLocaleString()+'件中、再現性あり'+pt.repro+'件・強い再現性'+pt.strong+'件。上位は寄り付きの9:00台に集中します。</small></p><table><tr><th>銘柄</th><th>曜日</th><th>時間帯</th><th>平均</th><th>勝率</th></tr>';
@@ -33,20 +76,22 @@ function dirWin(mean,winUp){return mean>=0?winUp:100-winUp;}
   document.getElementById('patterns').innerHTML=h+'</table>';
  }catch(e){document.getElementById('patterns').textContent='読み込めませんでした';}
  try{
-  const keys=['rain','rain05','prevdrop','mfirst','mlast'];let h='';
-  const nm=(await J('studio/cells_hourly.json')).names;
+  const keys=['rain','rain05','prevdrop','mfirst','mlast'];let h='';let best=null;
+  const nm=(await J('studio/cells_hourly.json')).names; S.names=nm;
   for(const k of keys){
    const d=await J('studio/cells_'+k+'.json');
    const rows=d.rows.filter(r=>r[5]>=20&&r[6]===1).map(r=>({code:r[0],wd:r[1],slot:r[2],mean:r[3],win:dirWin(r[3],r[4]),n:r[5]}))
      .sort((a,b)=>b.win-a.win).slice(0,3);
+   if(rows.length&&(!best||rows[0].win>best.win))best={label:d.label,...rows[0]};
    h+='<p><span class="tag">'+d.label+'</span></p><table><tr><th>銘柄</th><th>曜日</th><th>時間帯</th><th>平均</th><th>勝率</th></tr>';
    rows.forEach(r=>{h+='<tr><td>'+(nm[r.code]||r.code)+'（'+r.code+'）</td><td>'+r.wd+'</td><td>'+r.slot+'</td><td class="'+cls(r.mean)+'">'+fmt(r.mean)+'</td><td>'+r.win.toFixed(0)+'%</td></tr>';});
    h+='</table>';
   }
-  document.getElementById('condrank').innerHTML=h;
- }catch(e){document.getElementById('condrank').textContent='読み込めませんでした';}
+  S.condBest=best;
+  document.getElementById('condrank-body').innerHTML=h;
+ }catch(e){document.getElementById('condrank-body').textContent='読み込めませんでした';}
  try{
-  const w=await J('studio/watch.json');
+  const w=await J('studio/watch.json'); S.watch=w;
   let h='<p>条件を'+w.frozen_on+'に固定し、これから貯まるデータで答え合わせしています（後付けで条件は動かしません）。</p><p><strong>前方検証の成績：記録'+w.score.total+'件・的中'+w.score.hit+'／外れ'+w.score.miss+'</strong></p>';
   if(w.log.length){h+='<table><tr><th>日付</th><th>条件・銘柄</th><th>予想</th><th>実際</th><th>結果</th></tr>';
    w.log.forEach(r=>{h+='<tr><td>'+r.date.slice(5)+'</td><td>'+r.name+' '+r.wd+r.slot+'</td><td>'+r.dir+'</td><td class="'+cls(r.actual_pct)+'">'+fmt(r.actual_pct)+'</td><td>'+r.result+'</td></tr>';});
@@ -79,8 +124,20 @@ function dirWin(mean,winUp){return mean>=0?winUp:100-winUp;}
   renderPc();
  }catch(e){document.getElementById('podcast').textContent='読み込めませんでした';}
  try{
-  const st=await J('studio/stats.json');
+  const st=await J('studio/stats.json'); S.stats=st;
   document.getElementById('stats').innerHTML='<ul><li>60分足：日経225の'+st.stocks+'銘柄＋日経平均、'+st.from.slice(0,10)+'〜'+st.to.slice(0,10)+'、'+st.trading_days+'営業日、延べ'+st.bars.toLocaleString()+'本</li><li>平日の引け後に自動で積み上げ中（データ取得は無料の範囲のみ）</li><li>月曜朝にパターンの生き残り件数を再計算しています</li></ul>';
  }catch(e){document.getElementById('stats').textContent='読み込めませんでした';}
+ // 今日の要点タイル
+ try{
+  let t='';
+  if(S.rk){const top=S.rk.rows[0];
+   t+='<div class="tile"><div class="k">アラート（'+S.rk.date+'）</div><div class="v">'+S.rk.alerts+'件</div><div class="s">基準 不自然度'+S.rk.alert_threshold.toFixed(1)+'以上</div></div>';
+   t+='<div class="tile"><div class="k">不自然さ1位</div><div class="v" style="font-size:1.1rem">'+top.name+'</div><div class="s">不自然度 '+top.score.toFixed(1)+'／当日 <span class="'+cls(top.day_pct)+'">'+fmt(top.day_pct,1)+'</span></div></div>';}
+  if(S.condBest){const b=S.condBest;
+   t+='<div class="tile"><div class="k">条件ランキング1位</div><div class="v" style="font-size:1.1rem">'+(S.names?S.names[b.code]||b.code:b.code)+'</div><div class="s">'+b.label+'／'+b.wd+' '+b.slot+'／勝率 '+b.win.toFixed(0)+'%・平均 '+fmt(b.mean)+'</div></div>';}
+  if(S.watch){t+='<div class="tile"><div class="k">前方検証の成績</div><div class="v">的中 '+S.watch.score.hit+'／'+S.watch.score.total+'</div><div class="s">条件の追試（'+S.watch.frozen_on+'に固定）</div></div>';}
+  if(S.stats){t+='<div class="tile wide"><div class="k">データの蓄積</div><div class="v" style="font-size:1.1rem">60分足 '+S.stats.bars.toLocaleString()+'本</div><div class="s">'+S.stats.from.slice(0,10)+'〜'+S.stats.to.slice(0,10)+'（'+S.stats.trading_days+'営業日・'+S.stats.stocks+'銘柄＋日経平均）</div></div>';}
+  if(t)document.getElementById('summary').innerHTML=t;
+ }catch(e){}
 })();
 </script></html>
