@@ -1,0 +1,54 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全組み合わせ倉庫 | MARKET STUDIO</title><style>body{margin:0;background:linear-gradient(#dff1ff,#f8fbff);color:#0a3158;font-family:system-ui,sans-serif}.wrap{max-width:860px;margin:auto;padding:24px}header{background:#0b355c;color:white;border-radius:24px;padding:28px}header a{color:#bfe0ff}article{background:white;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 8px 26px #0b355c18}h1{margin:0 0 12px}h2{font-size:1.25rem;margin:0 0 6px}p{line-height:1.75}a{color:#0674cc;font-weight:700}footer{font-size:.85rem;color:#567;line-height:1.7}table{border-collapse:collapse;width:100%;font-size:.9rem;margin:10px 0}th,td{border-bottom:1px solid #dcebf7;padding:6px 4px;text-align:right}th:first-child,td:first-child{text-align:left}th{color:#0b355c}.up{color:#c0392b;font-weight:700}.down{color:#2471a3;font-weight:700}label{font-size:.9rem;margin-right:10px;display:inline-block;margin-bottom:8px}select,input{font-size:.95rem;padding:6px;border:1px solid #b9d4ea;border-radius:8px}small{color:#567}.mark{font-size:.75rem;background:#eaf4fd;border-radius:6px;padding:1px 6px}</style><div class="wrap"><header><small>MARKET STUDIO</small><h1>全組み合わせ倉庫</h1><p>曜日×時間帯の全セルと、条件別の全セルを検索・閲覧できるデータ置き場です。データが貯まり再計算されるたびに中身が差し替わります。</p><p><a href="index.html">トップページへ戻る</a></p></header>
+
+<article><h2>セル検索</h2>
+<div>
+<label>データ <select id="ds"><option value="hourly">曜日×時間帯（無条件）</option><option value="rain">雨の日</option><option value="rain05">雨の日（0.5mm以上）</option><option value="prevdrop">前日に大きく下げた翌日</option><option value="mfirst">月初</option><option value="mlast">月末</option></select></label>
+<label>曜日 <select id="wd"><option value="">全部</option><option>月</option><option>火</option><option>水</option><option>木</option><option>金</option><option>全曜日</option></select></label>
+<label>時間帯 <select id="slot"><option value="">全部</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option></select></label>
+<label>銘柄 <input id="q" type="text" placeholder="名前またはコード" size="14"></label>
+<label>勝率（方向） <select id="minwin"><option value="0">指定なし</option><option value="60">60%以上</option><option value="70">70%以上</option><option value="80">80%以上</option></select></label>
+<label>並び <select id="sort"><option value="win">勝率が高い順</option><option value="absmean">|平均|が大きい順</option><option value="n">件数が多い順</option></select></label>
+<label id="strongwrap"><input type="checkbox" id="strongonly"> 強い再現性のみ</label>
+</div>
+<p id="count"><small>読み込み中…</small></p>
+<table><tr><th>銘柄</th><th>曜日</th><th>時間帯</th><th>方向</th><th>平均</th><th>勝率</th><th>n</th><th></th></tr><tbody id="tbody"></tbody></table>
+<p><small>勝率は「そのセルの方向（平均の向き）へ動いた割合」。平均はその時間帯の始値→終値の平均騰落率です。表示は最大300件です。</small></p>
+</article>
+<footer>株価予想・売買推奨は行いません。過去のパターンが将来も続く保証はありません。データ出典：Yahoo Finance（非公式データ）、降水量は気象庁。</footer></div>
+<script>
+const fmt=(v,d=2)=>(v>0?'+':'')+Number(v).toFixed(d)+'%';
+const cls=v=>v>0?'up':(v<0?'down':'');
+let names={},cache={};
+async function J(p){const r=await fetch(p);if(!r.ok)throw new Error(p);return r.json();}
+async function loadDs(key){
+ if(cache[key])return cache[key];
+ if(key==='hourly'){const d=await J('studio/cells_hourly.json');names=d.names;
+  cache[key]=d.rows.map(r=>({code:r[0],wd:r[1],slot:r[2],mean:r[3],win:r[4],n:r[5],mark:r[7]?'<span class="mark">強い再現性</span>':(r[6]?'<span class="mark">再現性あり</span>':''),strong:r[7]}));}
+ else{const d=await J('studio/cells_'+key+'.json');
+  cache[key]=d.rows.map(r=>({code:r[0],wd:r[1],slot:r[2],mean:r[3],win:r[4],n:r[5],mark:r[6]?'<span class="mark">前半後半一致</span>':'',strong:0}));}
+ return cache[key];
+}
+async function render(){
+ const key=document.getElementById('ds').value;
+ document.getElementById('strongwrap').style.display=key==='hourly'?'':'none';
+ const rows=await loadDs(key);
+ const wd=document.getElementById('wd').value,slot=document.getElementById('slot').value,
+       q=document.getElementById('q').value.trim(),mw=Number(document.getElementById('minwin').value),
+       so=document.getElementById('strongonly').checked;
+ let out=rows.filter(r=>{
+   const dwin=r.mean>=0?r.win:100-r.win;
+   if(wd&&r.wd!==wd)return false;
+   if(slot&&r.slot!==slot)return false;
+   if(q&&!(names[r.code]||'').includes(q)&&!r.code.includes(q))return false;
+   if(dwin<mw)return false;
+   if(key==='hourly'&&so&&!r.strong)return false;
+   return true;}).map(r=>({...r,dwin:r.mean>=0?r.win:100-r.win}));
+ const sort=document.getElementById('sort').value;
+ out.sort((a,b)=>sort==='win'?b.dwin-a.dwin:sort==='absmean'?Math.abs(b.mean)-Math.abs(a.mean):b.n-a.n);
+ document.getElementById('count').innerHTML='<small>該当 '+out.length.toLocaleString()+' 件'+(out.length>300?'（上位300件を表示）':'')+'</small>';
+ document.getElementById('tbody').innerHTML=out.slice(0,300).map(r=>'<tr><td>'+(names[r.code]||r.code)+'（'+r.code+'）</td><td>'+r.wd+'</td><td>'+r.slot+'</td><td>'+(r.mean>=0?'上昇':'下落')+'</td><td class="'+cls(r.mean)+'">'+fmt(r.mean,3)+'</td><td>'+r.dwin.toFixed(0)+'%</td><td>'+r.n+'</td><td>'+r.mark+'</td></tr>').join('');
+}
+['ds','wd','slot','q','minwin','sort','strongonly'].forEach(id=>document.getElementById(id).addEventListener('change',render));
+document.getElementById('q').addEventListener('input',render);
+render();
+</script></html>
