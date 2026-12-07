@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T03:38:05.602Z",
-  "asOf": "2026-12-07",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-12-07T22:10:13.367Z",
+  "asOf": "2026-12-08",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 6,
-    "newsMemoryTotal": 1027,
-    "considered": 2,
-    "adoptedCards": 1,
+    "fetchedToday": 4,
+    "newsMemoryTotal": 1031,
+    "considered": 1,
+    "adoptedCards": 0,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-07T03:38:05.602Z"
+      "fetchedAt": "2026-12-07T22:10:13.367Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 63,
-      "added": 0,
-      "fetchedAt": "2026-12-07T03:38:05.602Z"
+      "read": 62,
+      "added": 1,
+      "fetchedAt": "2026-12-07T22:10:13.367Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-07T03:38:05.602Z"
+      "added": 3,
+      "fetchedAt": "2026-12-07T22:10:13.367Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-07T03:38:05.602Z"
+      "fetchedAt": "2026-12-07T22:10:13.367Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-07T03:38:05.602Z",
+      "fetchedAt": "2026-12-07T22:10:13.367Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,34 +94,7 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [
-    {
-      "id": "2cf1909ceb3b9d10e7d5a190b17481466d4f7491bb35656a0450576e392ec1a8",
-      "category": "金融政策・市場",
-      "title": "財務省が令和8年11月末時点の外貨準備等の状況を発表し、外貨準備高が1,168,458百万ドルとなり10月末と比べ10,661百万ドル減少した。",
-      "summary": "外貨準備高の総額や内訳の数値が更新された。",
-      "whatHappened": "財務省が令和8年11月末時点の外貨準備等の状況を発表し、外貨準備高が1,168,458百万ドルとなり10月末と比べ10,661百万ドル減少した。",
-      "whatChanged": "外貨準備高の総額や内訳の数値が更新された。",
-      "relatedThemes": [
-        "外貨準備高",
-        "財務省"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-06T23:50:00.000Z",
-      "firstSeenAt": "2026-12-07T02:54:59.289Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "外貨準備等の状況（令和8年11月末現在）",
-          "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html",
-          "source": "財務省"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "外貨準備高の総額や内訳の数値が更新された。"
-  ],
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
