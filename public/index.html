@@ -64,7 +64,7 @@ function dirWin(mean,winUp){return mean>=0?winUp:100-winUp;}
    let h='<p><small>'+pc.note+'</small></p>';
    pc.episodes.forEach((ep,i)=>{
     const isR=!!read[epid(ep)];
-    h+='<div class="ep'+(isR?' isread':'')+'"><div class="eptitle">'+ep.date+' '+ep.title+'（約'+ep.minutes+'分）'+(isR?' <span class="tag">既読</span>':'')+'</div>'
+    h+='<div class="ep'+(isR?' isread':'')+'"><div class="eptitle">'+ep.date+' <strong>'+ep.title+'</strong>（約'+ep.minutes+'分）'+(ep.no?' <span class="tag">第'+ep.no+'回</span>':'')+(isR?' <span class="tag">既読</span>':'')+'</div>'
       +(ep.file?'<audio controls preload="none" src="'+ep.file+'"></audio>':'<small>音声は準備中</small>')
       +'<div><button type="button" class="readbtn'+(isR?' off':'')+'" data-ep="'+i+'">'+(isR?'既読を外す':'聞いたら既読にする')+'</button></div></div>';
    });
