@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-03",
+ "alert_threshold": 9.0,
+ "alerts": 0,
+ "rows": [
+  {
+   "rank": 1,
+   "name": "ファーストリテイリング",
+   "code": "9983",
+   "score": 7.3,
+   "day_pct": -7.6
+  },
+  {
+   "rank": 2,
+   "name": "東京ガス",
+   "code": "9531",
+   "score": 3.3,
+   "day_pct": 1.0
+  },
+  {
+   "rank": 3,
+   "name": "武田薬品工業",
+   "code": "4502",
+   "score": 2.6,
+   "day_pct": 4.1
+  },
+  {
+   "rank": 4,
+   "name": "IHI",
+   "code": "7013",
+   "score": 2.0,
+   "day_pct": 6.0
+  },
+  {
+   "rank": 5,
+   "name": "三井金属鉱業",
+   "code": "5706",
+   "score": 1.7,
+   "day_pct": 13.0
+  },
+  {
+   "rank": 6,
+   "name": "中外製薬",
+   "code": "4519",
+   "score": 1.4,
+   "day_pct": 1.8
+  },
+  {
+   "rank": 7,
+   "name": "良品計画",
+   "code": "7453",
+   "score": 1.1,
+   "day_pct": -3.5
+  },
+  {
+   "rank": 8,
+   "name": "日本取引所グループ",
+   "code": "8697",
+   "score": 0.9,
+   "day_pct": 4.1
+  },
+  {
+   "rank": 9,
+   "name": "荏原製作所",
+   "code": "6361",
+   "score": 0.9,
+   "day_pct": 6.3
+  },
+  {
+   "rank": 10,
+   "name": "古河電気工業",
+   "code": "5801",
+   "score": 0.8,
+   "day_pct": 7.9
+  },
+  {
+   "rank": 11,
+   "name": "MS&ADインシュアランスグループホールディングス",
+   "code": "8725",
+   "score": 0.7,
+   "day_pct": -0.1
+  },
+  {
+   "rank": 12,
+   "name": "JX金属",
+   "code": "5016",
+   "score": 0.7,
+   "day_pct": 8.1
+  },
+  {
+   "rank": 13,
+   "name": "住友金属鉱山",
+   "code": "5713",
+   "score": 0.7,
+   "day_pct": 4.8
+  },
+  {
+   "rank": 14,
+   "name": "ソシオネクスト",
+   "code": "6526",
+   "score": 0.7,
+   "day_pct": 8.8
+  },
+  {
+   "rank": 15,
+   "name": "東京電力ホールディングス",
+   "code": "9501",
+   "score": 0.7,
+   "day_pct": 3.0
+  }
+ ]
+}
