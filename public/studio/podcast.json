@@ -4,19 +4,22 @@
  "episodes": [
   {
    "date": "2026-12-07",
-   "title": "第3回 書類と技をAIが引き継ぐ",
+   "no": 3,
+   "title": "書類と技をAIが引き継ぐ",
    "minutes": 10,
    "file": null
   },
   {
    "date": "2026-12-06",
-   "title": "第2回 スマホのライダー計測・点検ドローン",
+   "no": 2,
+   "title": "スマホのライダー計測・点検ドローン",
    "minutes": 9,
    "file": null
   },
   {
    "date": "2026-12-04",
-   "title": "第1回 昨日の経済ニュース",
+   "no": 1,
+   "title": "昨日の経済ニュース",
    "minutes": 10,
    "file": null
   }
