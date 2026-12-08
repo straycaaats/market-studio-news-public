@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T23:45:49.591Z",
+  "generatedAt": "2026-12-08T07:18:55.480Z",
   "asOf": "2026-12-08",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 4,
-    "newsMemoryTotal": 1031,
-    "considered": 1,
-    "adoptedCards": 0,
+    "fetchedToday": 12,
+    "newsMemoryTotal": 1039,
+    "considered": 5,
+    "adoptedCards": 3,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-07T23:45:49.591Z"
+      "fetchedAt": "2026-12-08T07:18:55.480Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 62,
-      "added": 0,
-      "fetchedAt": "2026-12-07T23:45:49.591Z"
+      "read": 60,
+      "added": 1,
+      "fetchedAt": "2026-12-08T07:18:55.480Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-07T23:45:49.591Z"
+      "fetchedAt": "2026-12-08T07:18:55.480Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-07T23:45:49.591Z"
+      "added": 7,
+      "fetchedAt": "2026-12-08T07:18:55.480Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-07T23:45:49.591Z",
+      "fetchedAt": "2026-12-08T07:18:55.480Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,7 +94,87 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [],
-  "summary": [],
+  "cards": [
+    {
+      "id": "8d101def890245a997e5ba83e9cbf409062e522ade668b03fec888a2f86b020d",
+      "category": "産業・エネルギー",
+      "title": "財務省が令和8年10月中の国際収支状況（速報）を公表し、貿易収支が赤字に転化したこと等により経常収支の黒字幅が縮小した。",
+      "summary": "経常収支が1兆9,034億円（前年同月比▲7,712億円）となり、貿易・サービス収支が▲8,690億円の赤字となった。",
+      "whatHappened": "財務省が令和8年10月中の国際収支状況（速報）を公表し、貿易収支が赤字に転化したこと等により経常収支の黒字幅が縮小した。",
+      "whatChanged": "経常収支が1兆9,034億円（前年同月比▲7,712億円）となり、貿易・サービス収支が▲8,690億円の赤字となった。",
+      "relatedThemes": [
+        "国際収支",
+        "貿易収支",
+        "経常収支"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-07T23:50:00.000Z",
+      "firstSeenAt": "2026-12-08T07:18:55.480Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "令和8年10月中 国際収支状況（速報）の概要",
+          "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "e5cc9f4e1c2fbb1a848bfc6d0dc05d8e4fc86d5eb8ce4fec59d0de42db397a59",
+      "category": "財政・国債",
+      "title": "財務省が30年利付国債（第92回）の第Ⅱ非価格競争入札結果を公表した。",
+      "summary": "募入決定額は548億円、発行価格は103円68銭（3.931％）に決定した。",
+      "whatHappened": "財務省が30年利付国債（第92回）の第Ⅱ非価格競争入札結果を公表した。",
+      "whatChanged": "募入決定額は548億円、発行価格は103円68銭（3.931％）に決定した。",
+      "relatedThemes": [
+        "国債入札",
+        "財務省",
+        "日本国債"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-08T06:15:00.000Z",
+      "firstSeenAt": "2026-12-08T07:18:55.480Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "30年利付国債（第92回）の第II非価格競争入札結果（令和8年12月8日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "0bad57f69eeeddc7db3209b4bb88969453a9feb06666e72f6549c7019139fccb",
+      "category": "財政・国債",
+      "title": "財務省が30年利付国債（第92回）の入札結果（価格競争入札および国債市場特別参加者・第Ⅰ非価格競争入札）を公表した。",
+      "summary": "価格競争入札の応募額は2兆513億円、募入決定額は4,628億円、募入平均価格は103円68銭（募入平均利回り3.931％）となった。",
+      "whatHappened": "財務省が30年利付国債（第92回）の入札結果（価格競争入札および国債市場特別参加者・第Ⅰ非価格競争入札）を公表した。",
+      "whatChanged": "価格競争入札の応募額は2兆513億円、募入決定額は4,628億円、募入平均価格は103円68銭（募入平均利回り3.931％）となった。",
+      "relatedThemes": [
+        "国債入札",
+        "財務省",
+        "日本国債"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-08T03:35:00.000Z",
+      "firstSeenAt": "2026-12-08T07:18:55.480Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "30年利付国債（第92回）の入札結果（令和8年12月8日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm",
+          "source": "財務省"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "経常収支が1兆9,034億円（前年同月比▲7,712億円）となり、貿易・サービス収支が▲8,690億円の赤字となった。",
+    "募入決定額は548億円、発行価格は103円68銭（3.931％）に決定した。",
+    "価格競争入札の応募額は2兆513億円、募入決定額は4,628億円、募入平均価格は103円68銭（募入平均利回り3.931％）となった。"
+  ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
