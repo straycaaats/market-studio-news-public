@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T21:53:22.575Z",
+  "generatedAt": "2026-12-09T06:14:02.522Z",
   "asOf": "2026-12-09",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 4,
-    "newsMemoryTotal": 1043,
-    "considered": 3,
-    "adoptedCards": 2,
+    "fetchedToday": 9,
+    "newsMemoryTotal": 1048,
+    "considered": 5,
+    "adoptedCards": 4,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-08T21:53:22.575Z"
+      "fetchedAt": "2026-12-09T06:14:02.522Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 61,
+      "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-08T21:53:22.575Z"
+      "fetchedAt": "2026-12-09T06:14:02.522Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-08T21:53:22.575Z"
+      "fetchedAt": "2026-12-09T06:14:02.522Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-08T21:53:22.575Z"
+      "added": 5,
+      "fetchedAt": "2026-12-09T06:14:02.522Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-08T21:53:22.575Z",
+      "fetchedAt": "2026-12-09T06:14:02.522Z",
       "error": "HTTP 403"
     }
   ],
@@ -96,57 +96,108 @@
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
-      "id": "609b3dcd4abf0dba1fce98a78016af55cc4612458872d05ccb9af05c97e8fcf6",
-      "category": "政策・公式発表",
-      "title": "就業者負担軽減支援金の2029年度本格導入に向けた支給要件や算定根拠（逓減開始年収・所得上限額など）について財務大臣が言及した。",
-      "summary": "支援金の支給額や対象範囲の検討経緯に関する公式見解が示された。",
-      "whatHappened": "就業者負担軽減支援金の2029年度本格導入に向けた支給要件や算定根拠（逓減開始年収・所得上限額など）について財務大臣が言及した。",
-      "whatChanged": "支援金の支給額や対象範囲の検討経緯に関する公式見解が示された。",
+      "id": "3fa1c78ac895819f80b17b271004f1ed45114a950c043a2cbe2e6f8a4287d73a",
+      "category": "金融政策・市場",
+      "title": "財務省が国際局為替市場課資金管理専門官の企画官級ポストの公募実施を発表した。",
+      "summary": "外貨準備の運用や外国の金融市場・経済動向の分析等を行う任期付職員等の募集が開始された。",
+      "whatHappened": "財務省が国際局為替市場課資金管理専門官の企画官級ポストの公募実施を発表した。",
+      "whatChanged": "外貨準備の運用や外国の金融市場・経済動向の分析等を行う任期付職員等の募集が開始された。",
       "relatedThemes": [
-        "経済政策",
-        "税制・社会保障"
+        "人事",
+        "財務省",
+        "為替市場"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-08T09:15:00.000Z",
-      "firstSeenAt": "2026-12-08T20:57:14.322Z",
+      "publishedAt": "2026-12-09T01:00:00.000Z",
+      "firstSeenAt": "2026-12-09T06:14:02.522Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261208.html",
+          "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
+          "url": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
           "source": "財務省"
         }
       ]
     },
     {
-      "id": "e5cc9f4e1c2fbb1a848bfc6d0dc05d8e4fc86d5eb8ce4fec59d0de42db397a59",
+      "id": "72540680df0fa105ca2afef29c2f0752332cf2835f2f62c32ec128dcf2982877",
       "category": "財政・国債",
-      "title": "30年利付国債（第92回）の第II非価格競争入札が実施され、募入決定額548億円、発行価格103円68銭で決定した。",
-      "summary": "30年国債の第II非価格競争入札の結果が公表された。",
-      "whatHappened": "30年利付国債（第92回）の第II非価格競争入札が実施され、募入決定額548億円、発行価格103円68銭で決定した。",
-      "whatChanged": "30年国債の第II非価格競争入札の結果が公表された。",
+      "title": "財務省が国庫短期証券（第1424回）の入札結果を公表した。",
+      "summary": "応募額9兆7,656億円に対して募入決定額が2兆3,163億9,000万円となり、募入平均利回りが1.5032％となった。",
+      "whatHappened": "財務省が国庫短期証券（第1424回）の入札結果を公表した。",
+      "whatChanged": "応募額9兆7,656億円に対して募入決定額が2兆3,163億9,000万円となり、募入平均利回りが1.5032％となった。",
       "relatedThemes": [
-        "国債入札",
-        "債券市場"
+        "国債",
+        "財務省",
+        "短期金融市場"
       ],
-      "status": "FOLLOW_UP",
+      "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-08T06:15:00.000Z",
-      "firstSeenAt": "2026-12-08T07:18:55.480Z",
+      "publishedAt": "2026-12-09T03:30:00.000Z",
+      "firstSeenAt": "2026-12-09T06:14:02.522Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "30年利付国債（第92回）の第II非価格競争入札結果（令和8年12月8日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+          "title": "国庫短期証券（第1424回）の入札結果",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "88c0f721ad0813c3b3d5d261579d41c03aae9f9bbc537632125aba9cb3ce9663",
+      "category": "財政・国債",
+      "title": "財務省が関税・外国為替等審議会関税分科会（令和8年11月6日開催）の議事録を公開した。",
+      "summary": "沖縄に係る関税制度上の特例措置や個別品目の関税率の見直し等に関する審議内容が明らかにされた。",
+      "whatHappened": "財務省が関税・外国為替等審議会関税分科会（令和8年11月6日開催）の議事録を公開した。",
+      "whatChanged": "沖縄に係る関税制度上の特例措置や個別品目の関税率の見直し等に関する審議内容が明らかにされた。",
+      "relatedThemes": [
+        "関税",
+        "貿易",
+        "財務省"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-09T02:30:00.000Z",
+      "firstSeenAt": "2026-12-09T06:14:02.522Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "関税・外国為替等審議会 関税分科会（令和8年11月6日開催）議事録",
+          "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "8979f9ca084e65524f610fdeb29e654c6a88b7aa654730b54033cf69502714fa",
+      "category": "財政・国債",
+      "title": "国庫短期証券（第1424回）の入札発行",
+      "summary": "） 8． 申込締切日時 令和8年12月9日 午前11時30分 9． 募入決定通知日 令和8年12月9日 10． 払込期日 令和8年12月10日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホームペー",
+      "whatHappened": "国庫短期証券（第1424回）の入札発行",
+      "whatChanged": "） 8． 申込締切日時 令和8年12月9日 午前11時30分 9． 募入決定通知日 令和8年12月9日 10． 払込期日 令和8年12月10日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホームペー",
+      "relatedThemes": [
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-09T01:20:00.000Z",
+      "firstSeenAt": "2026-12-09T06:14:02.522Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "国庫短期証券（第1424回）の入札発行",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "支援金の支給額や対象範囲の検討経緯に関する公式見解が示された。",
-    "30年国債の第II非価格競争入札の結果が公表された。"
+    "外貨準備の運用や外国の金融市場・経済動向の分析等を行う任期付職員等の募集が開始された。",
+    "応募額9兆7,656億円に対して募入決定額が2兆3,163億9,000万円となり、募入平均利回りが1.5032％となった。",
+    "沖縄に係る関税制度上の特例措置や個別品目の関税率の見直し等に関する審議内容が明らかにされた。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
