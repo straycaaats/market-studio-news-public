@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T06:50:47.575Z",
-  "asOf": "2026-12-09",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-12-09T23:44:07.548Z",
+  "asOf": "2026-12-10",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 10,
+    "fetchedToday": 0,
     "newsMemoryTotal": 1049,
-    "considered": 5,
-    "adoptedCards": 4,
+    "considered": 1,
+    "adoptedCards": 0,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-09T06:50:47.575Z"
+      "fetchedAt": "2026-12-09T23:44:07.548Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 62,
-      "added": 1,
-      "fetchedAt": "2026-12-09T06:50:47.575Z"
+      "read": 61,
+      "added": 0,
+      "fetchedAt": "2026-12-09T23:44:07.548Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-09T06:50:47.575Z"
+      "fetchedAt": "2026-12-09T23:44:07.548Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-09T06:50:47.575Z"
+      "fetchedAt": "2026-12-09T23:44:07.548Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-09T06:50:47.575Z",
+      "fetchedAt": "2026-12-09T23:44:07.548Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,108 +94,7 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [
-    {
-      "id": "3fa1c78ac895819f80b17b271004f1ed45114a950c043a2cbe2e6f8a4287d73a",
-      "category": "金融政策・市場",
-      "title": "財務省が国際局為替市場課資金管理専門官の企画官級ポストの公募を実施すると発表した。",
-      "summary": "外貨準備の運用に関する分析・調査等の業務を行う任期付職員等の募集が開始された。",
-      "whatHappened": "財務省が国際局為替市場課資金管理専門官の企画官級ポストの公募を実施すると発表した。",
-      "whatChanged": "外貨準備の運用に関する分析・調査等の業務を行う任期付職員等の募集が開始された。",
-      "relatedThemes": [
-        "財務省",
-        "職員公募"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-09T01:00:00.000Z",
-      "firstSeenAt": "2026-12-09T06:14:02.522Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
-          "url": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "72540680df0fa105ca2afef29c2f0752332cf2835f2f62c32ec128dcf2982877",
-      "category": "財政・国債",
-      "title": "財務省が国庫短期証券（第1424回）の入札結果を公表した。",
-      "summary": "応募額9兆7,656億円に対して募入決定額が2兆3,163億9,000万円などとなった。",
-      "whatHappened": "財務省が国庫短期証券（第1424回）の入札結果を公表した。",
-      "whatChanged": "応募額9兆7,656億円に対して募入決定額が2兆3,163億9,000万円などとなった。",
-      "relatedThemes": [
-        "国庫短期証券",
-        "入札結果"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-09T03:30:00.000Z",
-      "firstSeenAt": "2026-12-09T06:14:02.522Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国庫短期証券（第1424回）の入札結果",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "88c0f721ad0813c3b3d5d261579d41c03aae9f9bbc537632125aba9cb3ce9663",
-      "category": "財政・国債",
-      "title": "財務省が関税・外国為替等審議会関税分科会（令和8年11月6日開催）の議事録を公開した。",
-      "summary": "沖縄に係る関税制度上の特例措置や個別品目の関税率の見直しなどについての審議内容が明らかになった。",
-      "whatHappened": "財務省が関税・外国為替等審議会関税分科会（令和8年11月6日開催）の議事録を公開した。",
-      "whatChanged": "沖縄に係る関税制度上の特例措置や個別品目の関税率の見直しなどについての審議内容が明らかになった。",
-      "relatedThemes": [
-        "関税・外国為替等審議会",
-        "関税分科会"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-09T02:30:00.000Z",
-      "firstSeenAt": "2026-12-09T06:14:02.522Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "関税・外国為替等審議会 関税分科会（令和8年11月6日開催）議事録",
-          "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "8979f9ca084e65524f610fdeb29e654c6a88b7aa654730b54033cf69502714fa",
-      "category": "財政・国債",
-      "title": "財務省が国庫短期証券（第1424回）の入札発行の実施を通知した。",
-      "summary": "発行予定額が額面金額で3兆円程度として実施された。",
-      "whatHappened": "財務省が国庫短期証券（第1424回）の入札発行の実施を通知した。",
-      "whatChanged": "発行予定額が額面金額で3兆円程度として実施された。",
-      "relatedThemes": [
-        "国庫短期証券",
-        "入札発行"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-09T01:20:00.000Z",
-      "firstSeenAt": "2026-12-09T06:14:02.522Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国庫短期証券（第1424回）の入札発行",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
-          "source": "財務省"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "外貨準備の運用に関する分析・調査等の業務を行う任期付職員等の募集が開始された。",
-    "応募額9兆7,656億円に対して募入決定額が2兆3,163億9,000万円などとなった。",
-    "沖縄に係る関税制度上の特例措置や個別品目の関税率の見直しなどについての審議内容が明らかになった。"
-  ],
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
