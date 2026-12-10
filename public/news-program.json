@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T00:48:39.047Z",
+  "generatedAt": "2026-12-10T10:00:31.281Z",
   "asOf": "2026-12-10",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 3,
-    "newsMemoryTotal": 1052,
-    "considered": 1,
-    "adoptedCards": 0,
+    "fetchedToday": 22,
+    "newsMemoryTotal": 1071,
+    "considered": 5,
+    "adoptedCards": 4,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-10T00:48:39.047Z"
+      "fetchedAt": "2026-12-10T10:00:31.281Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 62,
+      "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-10T00:48:39.047Z"
+      "fetchedAt": "2026-12-10T10:00:31.281Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-10T00:48:39.047Z"
+      "added": 13,
+      "fetchedAt": "2026-12-10T10:00:31.281Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-10T00:48:39.047Z"
+      "added": 6,
+      "fetchedAt": "2026-12-10T10:00:31.281Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-10T00:48:39.047Z",
+      "fetchedAt": "2026-12-10T10:00:31.281Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,12 +89,110 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [],
-  "summary": [],
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
+  "cards": [
+    {
+      "id": "5ca86bd65d356cd523f6465dd6378fba590252b5fa4de5ebe776a30762e8cd53",
+      "category": "産業・エネルギー",
+      "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+      "summary": "X ポスト 0 エネルギー対策特別会計の借入金の入札結果 令和8年12月10日 財務省 本日、借入金の入札について、下記のように募入の決定を行いました。",
+      "whatHappened": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+      "whatChanged": "X ポスト 0 エネルギー対策特別会計の借入金の入札結果 令和8年12月10日 財務省 本日、借入金の入札について、下記のように募入の決定を行いました。",
+      "relatedThemes": [
+        "エネルギー",
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "firstSeenAt": "2026-12-10T10:00:31.281Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "f3f02a3cd45ddebec71caf3d2f1be554d0b42931412b7d18a3dbbd2f6c207362",
+      "category": "財政・国債",
+      "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+      "summary": "X ポスト --> 5年利付国債（第190回）の第Ⅱ非価格競争入札結果 令和8年12月10日 財務省 本日、5年利付国債（第190回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
+      "whatHappened": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+      "whatChanged": "X ポスト --> 5年利付国債（第190回）の第Ⅱ非価格競争入札結果 令和8年12月10日 財務省 本日、5年利付国債（第190回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
+      "relatedThemes": [
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-10T06:15:00.000Z",
+      "firstSeenAt": "2026-12-10T10:00:31.281Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "05f8ff253414e7133929039222de148a201035a4fac03149e5c4a465862ba195",
+      "category": "財政・国債",
+      "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+      "summary": "X ポスト --> 5年利付国債（第190回）の入札結果 令和8年12月10日 財務省 本日、5年利付国債（第190回）の価格競争入札、非競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "whatHappened": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+      "whatChanged": "X ポスト --> 5年利付国債（第190回）の入札結果 令和8年12月10日 財務省 本日、5年利付国債（第190回）の価格競争入札、非競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "relatedThemes": [
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-10T03:35:00.000Z",
+      "firstSeenAt": "2026-12-10T10:00:31.281Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "c7fdbf3e190f92bd221aa2945e6d7d297280dff230932d34c51ecc8853eb8c36",
+      "category": "財政・国債",
+      "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+      "summary": "） 9． 応募額一口の金額 （1）価格競争入札 1億円又はその整数倍 （2）非競争入札 百万円又はその整数倍 （3）国債市場特別参加者 ・第Ⅰ非価格競争入札 1億円又はその整数倍 10． 募入決定の方法 （1）価格競争入札 コンベンショナル方式 （2）非競争入札 案分による割り当て （ただし、応募限",
+      "whatHappened": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+      "whatChanged": "） 9． 応募額一口の金額 （1）価格競争入札 1億円又はその整数倍 （2）非競争入札 百万円又はその整数倍 （3）国債市場特別参加者 ・第Ⅰ非価格競争入札 1億円又はその整数倍 10． 募入決定の方法 （1）価格競争入札 コンベンショナル方式 （2）非競争入札 案分による割り当て （ただし、応募限",
+      "relatedThemes": [
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-10T01:30:00.000Z",
+      "firstSeenAt": "2026-12-10T10:00:31.281Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+          "source": "財務省"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "X ポスト 0 エネルギー対策特別会計の借入金の入札結果 令和8年12月10日 財務省 本日、借入金の入札について、下記のように募入の決定を行いました。",
+    "X ポスト --> 5年利付国債（第190回）の第Ⅱ非価格競争入札結果 令和8年12月10日 財務省 本日、5年利付国債（第190回）の第Ⅱ非価格競争入札について、下記のように募入の決定を行いました。",
+    "X ポスト --> 5年利付国債（第190回）の入札結果 令和8年12月10日 財務省 本日、5年利付国債（第190回）の価格競争入札、非競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。"
+  ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
