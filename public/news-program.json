@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T10:31:43.728Z",
-  "asOf": "2026-12-10",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-12-11T02:04:36.023Z",
+  "asOf": "2026-12-11",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 24,
-    "newsMemoryTotal": 1073,
-    "considered": 5,
-    "adoptedCards": 4,
+    "fetchedToday": 7,
+    "newsMemoryTotal": 1080,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-10T10:31:43.728Z"
+      "fetchedAt": "2026-12-11T02:04:36.023Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 64,
-      "added": 2,
-      "fetchedAt": "2026-12-10T10:31:43.728Z"
+      "read": 62,
+      "added": 1,
+      "fetchedAt": "2026-12-11T02:04:36.023Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-10T10:31:43.728Z"
+      "added": 1,
+      "fetchedAt": "2026-12-11T02:04:36.023Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-10T10:31:43.728Z"
+      "added": 5,
+      "fetchedAt": "2026-12-11T02:04:36.023Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-10T10:31:43.728Z",
+      "fetchedAt": "2026-12-11T02:04:36.023Z",
       "error": "HTTP 403"
     }
   ],
@@ -96,106 +96,33 @@
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
-      "id": "5ca86bd65d356cd523f6465dd6378fba590252b5fa4de5ebe776a30762e8cd53",
-      "category": "産業・エネルギー",
-      "title": "財務省がエネルギー対策特別会計の借入金入札結果を発表した。",
-      "summary": "エネルギー対策特別会計の借入金の募入が決定された。",
-      "whatHappened": "財務省がエネルギー対策特別会計の借入金入札結果を発表した。",
-      "whatChanged": "エネルギー対策特別会計の借入金の募入が決定された。",
-      "relatedThemes": [
-        "特別会計",
-        "財務省"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "firstSeenAt": "2026-12-10T10:00:31.281Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "f3f02a3cd45ddebec71caf3d2f1be554d0b42931412b7d18a3dbbd2f6c207362",
+      "id": "da172b174d5cf9f8d2f102081fc88a58229bb4627ac0932989b1f44ab42c99aa",
       "category": "財政・国債",
-      "title": "財務省が5年利付国債（第190回）の第II非価格競争入札結果を発表した。",
-      "summary": "第190回5年利付国債の第II非価格競争入札における募入が決定された。",
-      "whatHappened": "財務省が5年利付国債（第190回）の第II非価格競争入札結果を発表した。",
-      "whatChanged": "第190回5年利付国債の第II非価格競争入札における募入が決定された。",
+      "title": "財務省は国庫短期証券（第1425回）の価格競争入札および国債市場特別参加者・第Ⅰ非価格競争入札の実施を通知した。",
+      "summary": "発行予定額は額面金額で3兆1,000億円程度、発行日は令和8年12月14日、申込締切日時は令和8年12月11日午前11時30分に設定された。",
+      "whatHappened": "財務省は国庫短期証券（第1425回）の価格競争入札および国債市場特別参加者・第Ⅰ非価格競争入札の実施を通知した。",
+      "whatChanged": "発行予定額は額面金額で3兆1,000億円程度、発行日は令和8年12月14日、申込締切日時は令和8年12月11日午前11時30分に設定された。",
       "relatedThemes": [
-        "国債入札",
-        "財務省"
+        "国債",
+        "財務省",
+        "短期証券"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-10T06:15:00.000Z",
-      "firstSeenAt": "2026-12-10T10:00:31.281Z",
+      "publishedAt": "2026-12-11T01:20:00.000Z",
+      "firstSeenAt": "2026-12-11T02:04:36.023Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "05f8ff253414e7133929039222de148a201035a4fac03149e5c4a465862ba195",
-      "category": "財政・国債",
-      "title": "財務省が5年利付国債（第190回）の入札結果を発表した。",
-      "summary": "第190回5年利付国債の価格競争入札等の募入が決定された。",
-      "whatHappened": "財務省が5年利付国債（第190回）の入札結果を発表した。",
-      "whatChanged": "第190回5年利付国債の価格競争入札等の募入が決定された。",
-      "relatedThemes": [
-        "国債入札",
-        "財務省"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-10T03:35:00.000Z",
-      "firstSeenAt": "2026-12-10T10:00:31.281Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "c7fdbf3e190f92bd221aa2945e6d7d297280dff230932d34c51ecc8853eb8c36",
-      "category": "財政・国債",
-      "title": "財務省が5年利付国債（第190回）の入札実施を通知した。",
-      "summary": "第190回5年利付国債の入札発行の概要が通知された。",
-      "whatHappened": "財務省が5年利付国債（第190回）の入札実施を通知した。",
-      "whatChanged": "第190回5年利付国債の入札発行の概要が通知された。",
-      "relatedThemes": [
-        "国債入札",
-        "財務省"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-10T01:30:00.000Z",
-      "firstSeenAt": "2026-12-10T10:00:31.281Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+          "title": "国庫短期証券（第1425回）の入札発行",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "エネルギー対策特別会計の借入金の募入が決定された。",
-    "第190回5年利付国債の第II非価格競争入札における募入が決定された。",
-    "第190回5年利付国債の価格競争入札等の募入が決定された。"
+    "発行予定額は額面金額で3兆1,000億円程度、発行日は令和8年12月14日、申込締切日時は令和8年12月11日午前11時30分に設定された。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
