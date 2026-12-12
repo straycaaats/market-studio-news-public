@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T02:39:21.660Z",
+  "generatedAt": "2026-12-12T03:13:32.075Z",
   "asOf": "2026-12-12",
-  "edition": "MORNING",
-  "heading": "今日見る材料",
+  "edition": "EVENING",
+  "heading": "今日の振り返り",
   "counts": {
     "fetchedToday": 2,
     "newsMemoryTotal": 1090,
-    "considered": 2,
-    "adoptedCards": 1,
+    "considered": 1,
+    "adoptedCards": 0,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-12T02:39:21.660Z"
+      "fetchedAt": "2026-12-12T03:13:32.075Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 61,
       "added": 0,
-      "fetchedAt": "2026-12-12T02:39:21.660Z"
+      "fetchedAt": "2026-12-12T03:13:32.075Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-12T02:39:21.660Z"
+      "fetchedAt": "2026-12-12T03:13:32.075Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 2,
-      "fetchedAt": "2026-12-12T02:39:21.660Z"
+      "added": 0,
+      "fetchedAt": "2026-12-12T03:13:32.075Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-12T02:39:21.660Z",
+      "fetchedAt": "2026-12-12T03:13:32.075Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,35 +94,7 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [
-    {
-      "id": "58a2da519102a13e986073b4889ee5f4c0d723d3feabbf6526d70c186c00a00f",
-      "category": "金融政策・市場",
-      "title": "片山財務大臣が閣議後記者会見で、消費税・支援金法案の国会審議状況や為替動向について言及した。",
-      "summary": "消費税・支援金法案の成立に向けた丁寧な説明と審議対応、および米財務長官との認識共有に基づく為替介入への警戒感を示した。",
-      "whatHappened": "片山財務大臣が閣議後記者会見で、消費税・支援金法案の国会審議状況や為替動向について言及した。",
-      "whatChanged": "消費税・支援金法案の成立に向けた丁寧な説明と審議対応、および米財務長官との認識共有に基づく為替介入への警戒感を示した。",
-      "relatedThemes": [
-        "消費税・支援金法案",
-        "為替動向",
-        "財政政策"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-11T08:40:00.000Z",
-      "firstSeenAt": "2026-12-11T11:12:40.066Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
-          "source": "財務省"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "消費税・支援金法案の成立に向けた丁寧な説明と審議対応、および米財務長官との認識共有に基づく為替介入への警戒感を示した。"
-  ],
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
