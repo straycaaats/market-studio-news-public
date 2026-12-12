@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T11:38:10.162Z",
-  "asOf": "2026-12-11",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-12-12T01:57:39.584Z",
+  "asOf": "2026-12-12",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 15,
+    "fetchedToday": 0,
     "newsMemoryTotal": 1088,
-    "considered": 5,
-    "adoptedCards": 4,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-11T11:38:10.162Z"
+      "fetchedAt": "2026-12-12T01:57:39.584Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 63,
-      "added": 1,
-      "fetchedAt": "2026-12-11T11:38:10.162Z"
+      "read": 61,
+      "added": 0,
+      "fetchedAt": "2026-12-12T01:57:39.584Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-11T11:38:10.162Z"
+      "fetchedAt": "2026-12-12T01:57:39.584Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-11T11:38:10.162Z"
+      "fetchedAt": "2026-12-12T01:57:39.584Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-11T11:38:10.162Z",
+      "fetchedAt": "2026-12-12T01:57:39.584Z",
       "error": "HTTP 403"
     }
   ],
@@ -98,15 +98,15 @@
     {
       "id": "58a2da519102a13e986073b4889ee5f4c0d723d3feabbf6526d70c186c00a00f",
       "category": "金融政策・市場",
-      "title": "片山財務大臣が閣議後記者会見を行い、消費税・支援金法案の審議状況や為替に関する認識について述べた。",
-      "summary": "法案成立に向けた取り組みや、為替市場の動向に対する財務省の認識が示された。",
-      "whatHappened": "片山財務大臣が閣議後記者会見を行い、消費税・支援金法案の審議状況や為替に関する認識について述べた。",
-      "whatChanged": "法案成立に向けた取り組みや、為替市場の動向に対する財務省の認識が示された。",
+      "title": "片山財務大臣が閣議後記者会見を行い、消費税・支援金法案の審議状況や為替について言及した。",
+      "summary": "消費税・支援金法案の審議における答弁回数が1,000回に達する見込みとなったほか、為替に関して必要があればいつでも躊躇なく果断な措置を取る方針が示された。",
+      "whatHappened": "片山財務大臣が閣議後記者会見を行い、消費税・支援金法案の審議状況や為替について言及した。",
+      "whatChanged": "消費税・支援金法案の審議における答弁回数が1,000回に達する見込みとなったほか、為替に関して必要があればいつでも躊躇なく果断な措置を取る方針が示された。",
       "relatedThemes": [
-        "為替",
-        "経済政策"
+        "消費税・支援金法案",
+        "為替"
       ],
-      "status": "NEW",
+      "status": "FOLLOW_UP",
       "source": "財務省",
       "publishedAt": "2026-12-11T08:40:00.000Z",
       "firstSeenAt": "2026-12-11T11:12:40.066Z",
@@ -118,83 +118,10 @@
           "source": "財務省"
         }
       ]
-    },
-    {
-      "id": "fb6b81b07205f0829fdcd1060bd9357af7280a199eae5a16cb8b21cd2980a22c",
-      "category": "財政・国債",
-      "title": "国庫短期証券（第1425回）の価格競争入札および非価格競争入札の募入が決定された。",
-      "summary": "国庫短期証券の発行条件と応募・募入額が確定した。",
-      "whatHappened": "国庫短期証券（第1425回）の価格競争入札および非価格競争入札の募入が決定された。",
-      "whatChanged": "国庫短期証券の発行条件と応募・募入額が確定した。",
-      "relatedThemes": [
-        "国債",
-        "入札"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-11T03:30:00.000Z",
-      "firstSeenAt": "2026-12-11T11:12:40.066Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国庫短期証券（第1425回）の入札結果",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "da172b174d5cf9f8d2f102081fc88a58229bb4627ac0932989b1f44ab42c99aa",
-      "category": "財政・国債",
-      "title": "国庫短期証券（第1425回）の入札発行",
-      "summary": "） 8． 申込締切日時 令和8年12月11日 午前11時30分 9． 募入決定通知日 令和8年12月11日 10． 払込期日 令和8年12月14日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム",
-      "whatHappened": "国庫短期証券（第1425回）の入札発行",
-      "whatChanged": "） 8． 申込締切日時 令和8年12月11日 午前11時30分 9． 募入決定通知日 令和8年12月11日 10． 払込期日 令和8年12月14日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム",
-      "relatedThemes": [
-        "国債・円相場"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-11T01:20:00.000Z",
-      "firstSeenAt": "2026-12-11T02:04:36.023Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国庫短期証券（第1425回）の入札発行",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "2eb9c445fad3c83d0c19c27d46a4bbf9693afd45d04e7b2e440c0cf3b6952d23",
-      "category": "政策・公式発表",
-      "title": "日本とフィンランドの間で、現行の租税条約に代わる新条約について実質合意に至った。",
-      "summary": "両国間の投資・経済交流を一層促進するための規定拡充に向けた合意がなされた。",
-      "whatHappened": "日本とフィンランドの間で、現行の租税条約に代わる新条約について実質合意に至った。",
-      "whatChanged": "両国間の投資・経済交流を一層促進するための規定拡充に向けた合意がなされた。",
-      "relatedThemes": [
-        "税制",
-        "国際関係"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-11T06:00:00.000Z",
-      "firstSeenAt": "2026-12-11T11:12:40.066Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "フィンランドとの新租税条約について実質合意に至りました",
-          "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html",
-          "source": "財務省"
-        }
-      ]
     }
   ],
   "summary": [
-    "法案成立に向けた取り組みや、為替市場の動向に対する財務省の認識が示された。",
-    "国庫短期証券の発行条件と応募・募入額が確定した。",
-    "） 8． 申込締切日時 令和8年12月11日 午前11時30分 9． 募入決定通知日 令和8年12月11日 10． 払込期日 令和8年12月14日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム"
+    "消費税・支援金法案の審議における答弁回数が1,000回に達する見込みとなったほか、為替に関して必要があればいつでも躊躇なく果断な措置を取る方針が示された。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
