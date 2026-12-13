@@ -1,43 +1,43 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-13T01:57:24.992Z",
+  "generatedAt": "2026-12-13T09:19:23.794Z",
   "asOf": "2026-12-13",
-  "edition": "MORNING",
+  "edition": "EVENING",
   "sourceResults": [
     {
       "source": "総務省統計局",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-13T01:57:24.992Z"
+      "fetchedAt": "2026-12-13T09:19:23.794Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 60,
       "added": 0,
-      "fetchedAt": "2026-12-13T01:57:24.992Z"
+      "fetchedAt": "2026-12-13T09:19:23.794Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-13T01:57:24.992Z"
+      "fetchedAt": "2026-12-13T09:19:23.794Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-13T01:57:24.992Z"
+      "fetchedAt": "2026-12-13T09:19:23.794Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-13T01:57:24.992Z",
+      "fetchedAt": "2026-12-13T09:19:23.794Z",
       "error": "HTTP 403"
     }
   ],
