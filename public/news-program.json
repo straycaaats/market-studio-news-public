@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T11:53:45.499Z",
-  "asOf": "2026-12-12",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-12-13T00:39:36.022Z",
+  "asOf": "2026-12-13",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 2,
+    "fetchedToday": 0,
     "newsMemoryTotal": 1090,
     "considered": 1,
     "adoptedCards": 0,
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-12T11:53:45.499Z"
+      "fetchedAt": "2026-12-13T00:39:36.022Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 61,
+      "read": 60,
       "added": 0,
-      "fetchedAt": "2026-12-12T11:53:45.499Z"
+      "fetchedAt": "2026-12-13T00:39:36.022Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-12T11:53:45.499Z"
+      "fetchedAt": "2026-12-13T00:39:36.022Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-12T11:53:45.499Z"
+      "fetchedAt": "2026-12-13T00:39:36.022Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-12T11:53:45.499Z",
+      "fetchedAt": "2026-12-13T00:39:36.022Z",
       "error": "HTTP 403"
     }
   ],
