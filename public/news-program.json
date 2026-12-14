@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T00:13:45.702Z",
+  "generatedAt": "2026-12-14T01:10:57.256Z",
   "asOf": "2026-12-14",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 1,
-    "newsMemoryTotal": 1091,
-    "considered": 1,
-    "adoptedCards": 0,
+    "fetchedToday": 2,
+    "newsMemoryTotal": 1092,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-14T00:13:45.702Z"
+      "fetchedAt": "2026-12-14T01:10:57.256Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 59,
       "added": 1,
-      "fetchedAt": "2026-12-14T00:13:45.702Z"
+      "fetchedAt": "2026-12-14T01:10:57.256Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-14T00:13:45.702Z"
+      "fetchedAt": "2026-12-14T01:10:57.256Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-14T00:13:45.702Z"
+      "fetchedAt": "2026-12-14T01:10:57.256Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-14T00:13:45.702Z",
+      "fetchedAt": "2026-12-14T01:10:57.256Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,7 +94,35 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [],
-  "summary": [],
+  "cards": [
+    {
+      "id": "495d290b67552652b53d35fa70e4825f0175dc7051753c199741461247524078",
+      "category": "財政・国債",
+      "title": "日本銀行が12月10日現在の営業毎旬報告を公表した。",
+      "summary": "資産合計が627,647,486,552千円、負債および純資産合計が627,647,486,552千円となった（国債は506,819,777,246千円など）。",
+      "whatHappened": "日本銀行が12月10日現在の営業毎旬報告を公表した。",
+      "whatChanged": "資産合計が627,647,486,552千円、負債および純資産合計が627,647,486,552千円となった（国債は506,819,777,246千円など）。",
+      "relatedThemes": [
+        "日本銀行",
+        "営業毎旬報告",
+        "金融統計"
+      ],
+      "status": "NEW",
+      "source": "日本銀行",
+      "publishedAt": "2026-12-14T01:00:00.000Z",
+      "firstSeenAt": "2026-12-14T01:10:57.256Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "営業毎旬報告（12月10日現在）",
+          "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+          "source": "日本銀行"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "資産合計が627,647,486,552千円、負債および純資産合計が627,647,486,552千円となった（国債は506,819,777,246千円など）。"
+  ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
