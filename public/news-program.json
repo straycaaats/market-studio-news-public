@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T05:45:31.200Z",
+  "generatedAt": "2026-12-15T06:51:53.939Z",
   "asOf": "2026-12-15",
   "edition": "EVENING",
   "heading": "今日の振り返り",
   "counts": {
-    "fetchedToday": 8,
-    "newsMemoryTotal": 1102,
+    "fetchedToday": 10,
+    "newsMemoryTotal": 1104,
     "considered": 6,
-    "adoptedCards": 3,
+    "adoptedCards": 5,
     "failedSources": 1
   },
   "sourceResults": [
@@ -15,36 +15,36 @@
       "source": "総務省統計局",
       "status": "FETCHED",
       "read": 15,
-      "added": 2,
-      "fetchedAt": "2026-12-15T05:45:31.200Z"
+      "added": 0,
+      "fetchedAt": "2026-12-15T06:51:53.939Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 58,
-      "added": 1,
-      "fetchedAt": "2026-12-15T05:45:31.200Z"
+      "added": 0,
+      "fetchedAt": "2026-12-15T06:51:53.939Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-15T05:45:31.200Z"
+      "fetchedAt": "2026-12-15T06:51:53.939Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 5,
-      "fetchedAt": "2026-12-15T05:45:31.200Z"
+      "added": 2,
+      "fetchedAt": "2026-12-15T06:51:53.939Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-15T05:45:31.200Z",
+      "fetchedAt": "2026-12-15T06:51:53.939Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,21 +89,23 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": false,
+    "used": true,
     "model": "gemini-3.5-flash-lite",
-    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
+    "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
-  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
+  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
       "id": "71d676f75498ad0bea51ab4e471586bbfc2c7f07751e4b2328ffe38613e23d11",
       "category": "財政・国債",
-      "title": "流動性供給(第467回)入札結果",
-      "summary": "X ポスト --> 流動性供給（第467回）入札結果 令和8年12月15日 財務省 本日、入札参加者に対し流動性供給入札について、下記のように募入決定を行いました。",
-      "whatHappened": "流動性供給(第467回)入札結果",
-      "whatChanged": "X ポスト --> 流動性供給（第467回）入札結果 令和8年12月15日 財務省 本日、入札参加者に対し流動性供給入札について、下記のように募入決定を行いました。",
+      "title": "財務省が第467回流動性供給入札の実施結果を発表した。",
+      "summary": "応募額1兆6,403億円、募入決定額4,990億円で入札が実施された。",
+      "whatHappened": "財務省が第467回流動性供給入札の実施結果を発表した。",
+      "whatChanged": "応募額1兆6,403億円、募入決定額4,990億円で入札が実施された。",
       "relatedThemes": [
-        "国債・円相場"
+        "国債",
+        "財務省",
+        "金融市場"
       ],
       "status": "NEW",
       "source": "財務省",
@@ -142,15 +144,41 @@
       ]
     },
     {
+      "id": "c8e5f7c516781c4469b727f563b1d5dcaefb1c28fe92facdf8977fe78032430c",
+      "category": "政策・公式発表",
+      "title": "総務省統計局が2026年科学技術研究調査の結果を公表した。",
+      "summary": "企業、非営利団体・公的機関、大学等の調査結果が提示された。",
+      "whatHappened": "総務省統計局が2026年科学技術研究調査の結果を公表した。",
+      "whatChanged": "企業、非営利団体・公的機関、大学等の調査結果が提示された。",
+      "relatedThemes": [
+        "統計",
+        "科学技術",
+        "総務省"
+      ],
+      "status": "NEW",
+      "source": "総務省統計局",
+      "publishedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15T05:45:31.200Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "2026年（令和8年）科学技術研究調査結果",
+          "url": "https://www.stat.go.jp/data/kagaku/kekka/index.html",
+          "source": "総務省統計局"
+        }
+      ]
+    },
+    {
       "id": "e37b4cdd03ac95a2dd934aeca995cedfe8906e1e8c266ed17a2cd73cf6c91e71",
       "category": "財政・国債",
-      "title": "国債市場特別参加者会合（第122回）議事の要点",
-      "summary": "2. 令和9年1-3月期における物価連動債の発行額等について ＜当局案＞ ・発行額について、現状どおり、1回（四半期に一度実施）の入札当たりの発行額を2,500億円とし、買入消却について、現状どおり、買入額150億円（四半期に二度実施）の買入消却入札を行うこととしてはどうか。",
-      "whatHappened": "国債市場特別参加者会合（第122回）議事の要点",
-      "whatChanged": "2. 令和9年1-3月期における物価連動債の発行額等について ＜当局案＞ ・発行額について、現状どおり、1回（四半期に一度実施）の入札当たりの発行額を2,500億円とし、買入消却について、現状どおり、買入額150億円（四半期に二度実施）の買入消却入札を行うこととしてはどうか。",
+      "title": "第122回国債市場特別参加者会合の議事要点が公表された。",
+      "summary": "令和9年度の国債発行計画や令和9年1-3月期の物価連動債・流動性供給入札について意見交換が行われた。",
+      "whatHappened": "第122回国債市場特別参加者会合の議事要点が公表された。",
+      "whatChanged": "令和9年度の国債発行計画や令和9年1-3月期の物価連動債・流動性供給入札について意見交換が行われた。",
       "relatedThemes": [
-        "小売・消費",
-        "国債・円相場"
+        "国債",
+        "財務省",
+        "市場参加者"
       ],
       "status": "NEW",
       "source": "財務省",
@@ -164,12 +192,37 @@
           "source": "財務省"
         }
       ]
+    },
+    {
+      "id": "257ca4d9dfdc41beab1622da360e780fb61f5beb8552df3cd33559d662d52caf",
+      "category": "景気・企業",
+      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合がオンラインで開催された。",
+      "summary": "プロジェクトの進展や今後の組成について協議し、緊密な連携を確認した。",
+      "whatHappened": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合がオンラインで開催された。",
+      "whatChanged": "プロジェクトの進展や今後の組成について協議し、緊密な連携を確認した。",
+      "relatedThemes": [
+        "日米関係",
+        "投資",
+        "政府"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-15T04:00:00.000Z",
+      "firstSeenAt": "2026-12-15T05:45:31.200Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+          "source": "財務省"
+        }
+      ]
     }
   ],
   "summary": [
-    "X ポスト --> 流動性供給（第467回）入札結果 令和8年12月15日 財務省 本日、入札参加者に対し流動性供給入札について、下記のように募入決定を行いました。",
+    "応募額1兆6,403億円、募入決定額4,990億円で入札が実施された。",
     "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月15日 午前11時50分 8． 募入決定通知日 令和8年12月15日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間",
-    "2. 令和9年1-3月期における物価連動債の発行額等について ＜当局案＞ ・発行額について、現状どおり、1回（四半期に一度実施）の入札当たりの発行額を2,500億円とし、買入消却について、現状どおり、買入額150億円（四半期に二度実施）の買入消却入札を行うこととしてはどうか。"
+    "企業、非営利団体・公的機関、大学等の調査結果が提示された。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
