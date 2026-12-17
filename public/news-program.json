@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T19:52:53.621Z",
+  "generatedAt": "2026-12-17T01:56:49.381Z",
   "asOf": "2026-12-17",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 0,
-    "newsMemoryTotal": 1127,
-    "considered": 5,
-    "adoptedCards": 4,
+    "fetchedToday": 7,
+    "newsMemoryTotal": 1134,
+    "considered": 3,
+    "adoptedCards": 2,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-16T19:52:53.621Z"
+      "fetchedAt": "2026-12-17T01:56:49.381Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 60,
+      "read": 61,
       "added": 0,
-      "fetchedAt": "2026-12-16T19:52:53.621Z"
+      "fetchedAt": "2026-12-17T01:56:49.381Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-16T19:52:53.621Z"
+      "added": 4,
+      "fetchedAt": "2026-12-17T01:56:49.381Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-16T19:52:53.621Z"
+      "added": 3,
+      "fetchedAt": "2026-12-17T01:56:49.381Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-16T19:52:53.621Z",
+      "fetchedAt": "2026-12-17T01:56:49.381Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,111 +89,66 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": false,
+    "used": true,
     "model": "gemini-3.5-flash-lite",
-    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:parsed.filter is not a function"
+    "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
-  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:parsed.filter is not a function",
+  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
-      "id": "222aae6f9e0f9a3f5a1587c6f6b7867c6241ede9405ece1e9da4e86c2eab6066",
+      "id": "60ed365b483316a7c5f4e97e403fb3b18adb2ee90177cc7f2e84348153b1d524",
       "category": "財政・国債",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
-      "summary": "これは既におおよその見通しがついているということかと思うんですけれども、総理が発言されていたように、新規国債の発行額を40兆円程度に収まりそうなのか、現状見えている範囲で",
-      "whatHappened": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
-      "whatChanged": "これは既におおよその見通しがついているということかと思うんですけれども、総理が発言されていたように、新規国債の発行額を40兆円程度に収まりそうなのか、現状見えている範囲で",
+      "title": "財務省が20年利付国債（第198回）の価格競争入札および非価格競争入札の実施を通知した。",
+      "summary": "発行予定額が額面金額で7,000億円程度の20年国債入札等のスケジュールが示された。",
+      "whatHappened": "財務省が20年利付国債（第198回）の価格競争入札および非価格競争入札の実施を通知した。",
+      "whatChanged": "発行予定額が額面金額で7,000億円程度の20年国債入札等のスケジュールが示された。",
       "relatedThemes": [
-        "小売・消費",
-        "国債・円相場"
+        "国債",
+        "財務省",
+        "入札発行"
       ],
-      "status": "FOLLOW_UP",
+      "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-16T05:20:00.000Z",
-      "firstSeenAt": "2026-12-16T09:38:38.417Z",
+      "publishedAt": "2026-12-17T01:30:00.000Z",
+      "firstSeenAt": "2026-12-17T01:56:49.381Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
+          "title": "20年利付国債（第198回）の入札発行（令和8年12月17日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261217.htm",
           "source": "財務省"
         }
       ]
     },
     {
-      "id": "064c881bd4ad1208fc068c7f36054099bfa96b089973e728511b3961503d00be",
-      "category": "暮らし・消費",
-      "title": "本店見学案内担当者の募集について",
-      "summary": "4．募集人員 若干名 5．勤務地 （雇入れ直後） 日本銀行本店（情報サービス局） （変更の範囲） 雇入れ直後と同じ。",
-      "whatHappened": "本店見学案内担当者の募集について",
-      "whatChanged": "4．募集人員 若干名 5．勤務地 （雇入れ直後） 日本銀行本店（情報サービス局） （変更の範囲） 雇入れ直後と同じ。",
-      "relatedThemes": [
-        "銀行・保険",
-        "雇用"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "日本銀行",
-      "publishedAt": "2026-12-16T02:00:00.000Z",
-      "firstSeenAt": "2026-12-16T03:58:12.503Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "本店見学案内担当者の募集について",
-          "url": "https://www.boj.or.jp/about/recruit/rec261216a.htm",
-          "source": "日本銀行"
-        }
-      ]
-    },
-    {
-      "id": "f42e53a9dc819bdf364ef92f37834d249841fe239175ef91b7096d27511ca219",
-      "category": "金融政策・市場",
-      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
-      "summary": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました 2026年12月16日 日本銀行 金融経済教育推進機構が主催し、日本銀行が後援するコンクールの審査結果が決定し、日本銀行総裁賞が公表されました。",
-      "whatHappened": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
-      "whatChanged": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました 2026年12月16日 日本銀行 金融経済教育推進機構が主催し、日本銀行が後援するコンクールの審査結果が決定し、日本銀行総裁賞が公表されました。",
-      "relatedThemes": [
-        "銀行・保険"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "日本銀行",
-      "publishedAt": "2026-12-16T05:05:00.000Z",
-      "firstSeenAt": "2026-12-16T09:38:38.417Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
-          "url": "https://www.boj.or.jp/about/release_2026/rel261216a.htm",
-          "source": "日本銀行"
-        }
-      ]
-    },
-    {
-      "id": "96559d65241385dbb992ad022a2fe3c3d3509e4383801c70e47ce4b7bb1de93b",
+      "id": "3da1f4b33a3586facfe7728311c8248dcfa17c2d59e81c9c85d5c620199c24c3",
       "category": "財政・国債",
-      "title": "国庫短期証券（第1426回）の入札結果",
-      "summary": "X ポスト 国庫短期証券（第1426回）の入札結果 令和8年12月16日 財務省 本日実施した国庫短期証券（第1426回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
-      "whatHappened": "国庫短期証券（第1426回）の入札結果",
-      "whatChanged": "X ポスト 国庫短期証券（第1426回）の入札結果 令和8年12月16日 財務省 本日実施した国庫短期証券（第1426回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "title": "財務省が国庫短期証券（第1427回）の価格競争入札および非価格競争入札の実施を通知した。",
+      "summary": "発行予定額が額面金額で3兆1,000億円程度の国庫短期証券の入札実施が通知された。",
+      "whatHappened": "財務省が国庫短期証券（第1427回）の価格競争入札および非価格競争入札の実施を通知した。",
+      "whatChanged": "発行予定額が額面金額で3兆1,000億円程度の国庫短期証券の入札実施が通知された。",
       "relatedThemes": [
-        "国債・円相場"
+        "国庫短期証券",
+        "財務省",
+        "入札発行"
       ],
-      "status": "FOLLOW_UP",
+      "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-16T03:30:00.000Z",
-      "firstSeenAt": "2026-12-16T03:58:12.503Z",
+      "publishedAt": "2026-12-17T01:20:00.000Z",
+      "firstSeenAt": "2026-12-17T01:56:49.381Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "国庫短期証券（第1426回）の入札結果",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
+          "title": "国庫短期証券（第1427回）の入札発行",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261217.htm",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "これは既におおよその見通しがついているということかと思うんですけれども、総理が発言されていたように、新規国債の発行額を40兆円程度に収まりそうなのか、現状見えている範囲で",
-    "4．募集人員 若干名 5．勤務地 （雇入れ直後） 日本銀行本店（情報サービス局） （変更の範囲） 雇入れ直後と同じ。",
-    "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました 2026年12月16日 日本銀行 金融経済教育推進機構が主催し、日本銀行が後援するコンクールの審査結果が決定し、日本銀行総裁賞が公表されました。"
+    "発行予定額が額面金額で7,000億円程度の20年国債入札等のスケジュールが示された。",
+    "発行予定額が額面金額で3兆1,000億円程度の国庫短期証券の入札実施が通知された。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
