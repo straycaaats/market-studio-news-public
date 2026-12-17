@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T02:34:09.395Z",
-  "asOf": "2026-12-17",
+  "generatedAt": "2026-12-17T15:26:44.721Z",
+  "asOf": "2026-12-18",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 7,
-    "newsMemoryTotal": 1134,
-    "considered": 3,
-    "adoptedCards": 2,
+    "fetchedToday": 5,
+    "newsMemoryTotal": 1139,
+    "considered": 7,
+    "adoptedCards": 3,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-17T02:34:09.395Z"
+      "fetchedAt": "2026-12-17T15:26:44.721Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 61,
       "added": 0,
-      "fetchedAt": "2026-12-17T02:34:09.395Z"
+      "fetchedAt": "2026-12-17T15:26:44.721Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-17T02:34:09.395Z"
+      "fetchedAt": "2026-12-17T15:26:44.721Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-17T02:34:09.395Z"
+      "added": 5,
+      "fetchedAt": "2026-12-17T15:26:44.721Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-17T02:34:09.395Z",
+      "fetchedAt": "2026-12-17T15:26:44.721Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,32 +89,54 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
   "cards": [
     {
-      "id": "60ed365b483316a7c5f4e97e403fb3b18adb2ee90177cc7f2e84348153b1d524",
+      "id": "b6aed2441dfcfc43266a354e1ae03fe54d0ba2cf6f4ae4290b08dbee7b63513c",
       "category": "財政・国債",
-      "title": "財務省は20年利付国債（第198回）の入札発行を実施することを通知した。",
-      "summary": "発行予定額は額面金額で7,000億円程度、表面利率は年3.8パーセント。",
-      "whatHappened": "財務省は20年利付国債（第198回）の入札発行を実施することを通知した。",
-      "whatChanged": "発行予定額は額面金額で7,000億円程度、表面利率は年3.8パーセント。",
+      "title": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
+      "summary": "X ポスト 0 --> 20年利付国債（第198回）の入札結果 令和8年12月17日 財務省 本日、20年利付国債（第198回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "whatHappened": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
+      "whatChanged": "X ポスト 0 --> 20年利付国債（第198回）の入札結果 令和8年12月17日 財務省 本日、20年利付国債（第198回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
       "relatedThemes": [
-        "国債入札",
-        "財務省"
+        "国債・円相場"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-17T01:30:00.000Z",
-      "firstSeenAt": "2026-12-17T01:56:49.381Z",
+      "publishedAt": "2026-12-17T03:35:00.000Z",
+      "firstSeenAt": "2026-12-17T15:26:44.721Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "20年利付国債（第198回）の入札発行（令和8年12月17日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261217.htm",
+          "title": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "c985ff92ff6f1ff81835658859e64b166482eb195a413859c8b1c76002142b3b",
+      "category": "財政・国債",
+      "title": "国庫短期証券（第1427回）の入札結果",
+      "summary": "X ポスト 0 国庫短期証券（第1427回）の入札結果 令和8年12月17日 財務省 本日実施した国庫短期証券（第1427回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "whatHappened": "国庫短期証券（第1427回）の入札結果",
+      "whatChanged": "X ポスト 0 国庫短期証券（第1427回）の入札結果 令和8年12月17日 財務省 本日実施した国庫短期証券（第1427回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "relatedThemes": [
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-17T03:30:00.000Z",
+      "firstSeenAt": "2026-12-17T15:26:44.721Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "国庫短期証券（第1427回）の入札結果",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
           "source": "財務省"
         }
       ]
@@ -122,15 +144,14 @@
     {
       "id": "3da1f4b33a3586facfe7728311c8248dcfa17c2d59e81c9c85d5c620199c24c3",
       "category": "財政・国債",
-      "title": "財務省は国庫短期証券（第1427回）の入札発行の実施を通知した。",
-      "summary": "発行予定額は額面金額で3兆1,000億円程度。",
-      "whatHappened": "財務省は国庫短期証券（第1427回）の入札発行の実施を通知した。",
-      "whatChanged": "発行予定額は額面金額で3兆1,000億円程度。",
+      "title": "国庫短期証券（第1427回）の入札発行",
+      "summary": "） 8． 申込締切日時 令和8年12月17日 午前11時30分 9． 募入決定通知日 令和8年12月17日 10． 払込期日 令和8年12月21日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム",
+      "whatHappened": "国庫短期証券（第1427回）の入札発行",
+      "whatChanged": "） 8． 申込締切日時 令和8年12月17日 午前11時30分 9． 募入決定通知日 令和8年12月17日 10． 払込期日 令和8年12月21日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム",
       "relatedThemes": [
-        "国庫短期証券",
-        "財務省"
+        "国債・円相場"
       ],
-      "status": "NEW",
+      "status": "FOLLOW_UP",
       "source": "財務省",
       "publishedAt": "2026-12-17T01:20:00.000Z",
       "firstSeenAt": "2026-12-17T01:56:49.381Z",
@@ -145,8 +166,9 @@
     }
   ],
   "summary": [
-    "発行予定額は額面金額で7,000億円程度、表面利率は年3.8パーセント。",
-    "発行予定額は額面金額で3兆1,000億円程度。"
+    "X ポスト 0 --> 20年利付国債（第198回）の入札結果 令和8年12月17日 財務省 本日、20年利付国債（第198回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+    "X ポスト 0 国庫短期証券（第1427回）の入札結果 令和8年12月17日 財務省 本日実施した国庫短期証券（第1427回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+    "） 8． 申込締切日時 令和8年12月17日 午前11時30分 9． 募入決定通知日 令和8年12月17日 10． 払込期日 令和8年12月21日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
