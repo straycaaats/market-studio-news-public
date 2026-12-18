@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T16:27:26.281Z",
+  "generatedAt": "2026-12-18T01:02:34.104Z",
   "asOf": "2026-12-18",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 5,
-    "newsMemoryTotal": 1139,
-    "considered": 7,
+    "fetchedToday": 9,
+    "newsMemoryTotal": 1143,
+    "considered": 5,
     "adoptedCards": 3,
     "failedSources": 1
   },
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-17T16:27:26.281Z"
+      "fetchedAt": "2026-12-18T01:02:34.104Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 61,
-      "added": 0,
-      "fetchedAt": "2026-12-17T16:27:26.281Z"
+      "read": 64,
+      "added": 2,
+      "fetchedAt": "2026-12-18T01:02:34.104Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-17T16:27:26.281Z"
+      "fetchedAt": "2026-12-18T01:02:34.104Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-17T16:27:26.281Z"
+      "added": 2,
+      "fetchedAt": "2026-12-18T01:02:34.104Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-17T16:27:26.281Z",
+      "fetchedAt": "2026-12-18T01:02:34.104Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,86 +89,91 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": false,
+    "used": true,
     "model": "gemini-3.5-flash-lite",
-    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
+    "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
-  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
+  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
-      "id": "b6aed2441dfcfc43266a354e1ae03fe54d0ba2cf6f4ae4290b08dbee7b63513c",
-      "category": "財政・国債",
-      "title": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
-      "summary": "X ポスト 0 --> 20年利付国債（第198回）の入札結果 令和8年12月17日 財務省 本日、20年利付国債（第198回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
-      "whatHappened": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
-      "whatChanged": "X ポスト 0 --> 20年利付国債（第198回）の入札結果 令和8年12月17日 財務省 本日、20年利付国債（第198回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "id": "59afb3f7b4634cc5c04027725b4630ace7e9d81bf48cbee653283735dd289827",
+      "category": "金融政策・市場",
+      "title": "「外国為替の取引等の報告に関する省令」に基づき、令和9年1月分における換算レートが定められた。",
+      "summary": "外国為替報告用の換算レートが更新された。",
+      "whatHappened": "「外国為替の取引等の報告に関する省令」に基づき、令和9年1月分における換算レートが定められた。",
+      "whatChanged": "外国為替報告用の換算レートが更新された。",
       "relatedThemes": [
-        "国債・円相場"
+        "外国為替",
+        "日本銀行"
       ],
       "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-17T03:35:00.000Z",
-      "firstSeenAt": "2026-12-17T15:26:44.721Z",
+      "source": "日本銀行",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-18T01:02:34.104Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
-          "source": "財務省"
+          "title": "報告省令レート（1月分）",
+          "url": "https://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
+          "source": "日本銀行"
         }
       ]
     },
     {
-      "id": "c985ff92ff6f1ff81835658859e64b166482eb195a413859c8b1c76002142b3b",
-      "category": "財政・国債",
-      "title": "国庫短期証券（第1427回）の入札結果",
-      "summary": "X ポスト 0 国庫短期証券（第1427回）の入札結果 令和8年12月17日 財務省 本日実施した国庫短期証券（第1427回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
-      "whatHappened": "国庫短期証券（第1427回）の入札結果",
-      "whatChanged": "X ポスト 0 国庫短期証券（第1427回）の入札結果 令和8年12月17日 財務省 本日実施した国庫短期証券（第1427回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
+      "id": "4509bfcfa1da2007e3e9e08f8ab0c121fb2c6ebbc2085f05633556469d7e0d4f",
+      "category": "金融政策・市場",
+      "title": "令和9年1月中において適用される基準外国為替相場および裁定外国為替相場が公示された。",
+      "summary": "1米ドルにつき本邦通貨159円などの基準外国為替相場が定められた。",
+      "whatHappened": "令和9年1月中において適用される基準外国為替相場および裁定外国為替相場が公示された。",
+      "whatChanged": "1米ドルにつき本邦通貨159円などの基準外国為替相場が定められた。",
       "relatedThemes": [
-        "国債・円相場"
+        "外国為替相場",
+        "日本銀行",
+        "財務省"
       ],
       "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-17T03:30:00.000Z",
-      "firstSeenAt": "2026-12-17T15:26:44.721Z",
+      "source": "日本銀行",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-18T01:02:34.104Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "国庫短期証券（第1427回）の入札結果",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
-          "source": "財務省"
+          "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+          "url": "https://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+          "source": "日本銀行"
         }
       ]
     },
     {
-      "id": "3da1f4b33a3586facfe7728311c8248dcfa17c2d59e81c9c85d5c620199c24c3",
+      "id": "dc1fabaea4feb356804dad8309f33b3b520fc46fada784467c695e3da2e866d7",
       "category": "財政・国債",
-      "title": "国庫短期証券（第1427回）の入札発行",
-      "summary": "） 8． 申込締切日時 令和8年12月17日 午前11時30分 9． 募入決定通知日 令和8年12月17日 10． 払込期日 令和8年12月21日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム",
-      "whatHappened": "国庫短期証券（第1427回）の入札発行",
-      "whatChanged": "） 8． 申込締切日時 令和8年12月17日 午前11時30分 9． 募入決定通知日 令和8年12月17日 10． 払込期日 令和8年12月21日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム",
+      "title": "第10回日EU税関協力合同委員会およびEU税関改革セミナーが開催され、税関行政や電子商取引への対応などについて意見交換が行われた。",
+      "summary": "7年ぶり・コロナ禍以降初となる日EU税関協力合同委員会が対面とオンラインのハイブリッド形式で実施された。",
+      "whatHappened": "第10回日EU税関協力合同委員会およびEU税関改革セミナーが開催され、税関行政や電子商取引への対応などについて意見交換が行われた。",
+      "whatChanged": "7年ぶり・コロナ禍以降初となる日EU税関協力合同委員会が対面とオンラインのハイブリッド形式で実施された。",
       "relatedThemes": [
-        "国債・円相場"
+        "日EU関係",
+        "税関行政",
+        "関税・物流"
       ],
-      "status": "FOLLOW_UP",
+      "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-17T01:20:00.000Z",
-      "firstSeenAt": "2026-12-17T01:56:49.381Z",
+      "publishedAt": "2026-12-18T00:30:00.000Z",
+      "firstSeenAt": "2026-12-18T01:02:34.104Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "国庫短期証券（第1427回）の入札発行",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261217.htm",
+          "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
+          "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "X ポスト 0 --> 20年利付国債（第198回）の入札結果 令和8年12月17日 財務省 本日、20年利付国債（第198回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
-    "X ポスト 0 国庫短期証券（第1427回）の入札結果 令和8年12月17日 財務省 本日実施した国庫短期証券（第1427回）の価格競争入札及び国債市場特別参加者・第Ⅰ非価格競争入札について、下記のように募入の決定を行いました。",
-    "） 8． 申込締切日時 令和8年12月17日 午前11時30分 9． 募入決定通知日 令和8年12月17日 10． 払込期日 令和8年12月21日 連絡・問い合わせ先 理財局国債業務課短期国債係 電話（代表）03(3581)4111 (内線5583） 夜間直通 03(3581)4159 財務省ホーム"
+    "外国為替報告用の換算レートが更新された。",
+    "1米ドルにつき本邦通貨159円などの基準外国為替相場が定められた。",
+    "7年ぶり・コロナ禍以降初となる日EU税関協力合同委員会が対面とオンラインのハイブリッド形式で実施された。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
