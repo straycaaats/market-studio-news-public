@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T16:10:14.234Z",
+  "generatedAt": "2026-12-19T00:55:23.608Z",
   "asOf": "2026-12-19",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
     "fetchedToday": 13,
     "newsMemoryTotal": 1156,
-    "considered": 8,
-    "adoptedCards": 3,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-18T16:10:14.234Z"
+      "fetchedAt": "2026-12-19T00:55:23.608Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 65,
+      "read": 64,
       "added": 0,
-      "fetchedAt": "2026-12-18T16:10:14.234Z"
+      "fetchedAt": "2026-12-19T00:55:23.608Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-18T16:10:14.234Z"
+      "fetchedAt": "2026-12-19T00:55:23.608Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-18T16:10:14.234Z"
+      "fetchedAt": "2026-12-19T00:55:23.608Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-18T16:10:14.234Z",
+      "fetchedAt": "2026-12-19T00:55:23.608Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,47 +89,23 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": false,
+    "used": true,
     "model": "gemini-3.5-flash-lite",
-    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
+    "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
-  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
+  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
-    {
-      "id": "b834b8286a63ab20bb62f58a4535cbf5c9d1a9439b79bf2b067b11619a741015",
-      "category": "財政・国債",
-      "title": "令和9年度における関税率及び関税制度の改正等についての答申",
-      "summary": "X ポスト 令和9年度における関税率及び関税制度の改正等についての答申 令和8年12月18日 財務大臣 片山 さつき 殿 関税・外国為替等審議会会長 神作 裕之 答申書 令和7年5月14日付財関第486号をもって諮問のあった関税率及び関税制度の改正について、本審議会の意見を下記のとおり答申する。",
-      "whatHappened": "令和9年度における関税率及び関税制度の改正等についての答申",
-      "whatChanged": "X ポスト 令和9年度における関税率及び関税制度の改正等についての答申 令和8年12月18日 財務大臣 片山 さつき 殿 関税・外国為替等審議会会長 神作 裕之 答申書 令和7年5月14日付財関第486号をもって諮問のあった関税率及び関税制度の改正について、本審議会の意見を下記のとおり答申する。",
-      "relatedThemes": [
-        "輸出・製造業",
-        "国債・円相場"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-18T06:01:00.000Z",
-      "firstSeenAt": "2026-12-18T15:25:45.357Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和9年度における関税率及び関税制度の改正等についての答申",
-          "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/report/20261218_toushin.html",
-          "source": "財務省"
-        }
-      ]
-    },
     {
       "id": "256b25ff64ff5882dd2e0ef6cdc1ccc8f1a20e57a0665f9ec579fb7eb733f5cb",
       "category": "金融政策・市場",
-      "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
-      "summary": "この間、中銀総裁が各国で決定を行っていましたからね。",
-      "whatHappened": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
-      "whatChanged": "この間、中銀総裁が各国で決定を行っていましたからね。",
+      "title": "G7財務大臣・中銀総裁会議がオンラインで開催され、世界経済やウクライナ情勢、議長国の引き継ぎ等について議論が行われた。",
+      "summary": "日本が世銀への信用補完を通じた35億ドルのウクライナ追加支援を実施することを表明した。",
+      "whatHappened": "G7財務大臣・中銀総裁会議がオンラインで開催され、世界経済やウクライナ情勢、議長国の引き継ぎ等について議論が行われた。",
+      "whatChanged": "日本が世銀への信用補完を通じた35億ドルのウクライナ追加支援を実施することを表明した。",
       "relatedThemes": [
-        "銀行・保険",
-        "輸出・製造業",
-        "エネルギー"
+        "G7",
+        "為替・世界経済",
+        "ウクライナ支援"
       ],
       "status": "NEW",
       "source": "財務省",
@@ -143,33 +119,10 @@
           "source": "財務省"
         }
       ]
-    },
-    {
-      "id": "dc1fabaea4feb356804dad8309f33b3b520fc46fada784467c695e3da2e866d7",
-      "category": "財政・国債",
-      "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
-      "summary": "また、急増する電子商取引貨物への対応や、少額貨物に係る関税制度・手数料制度の見直しなど、通関・物流実務に影響を及ぼし得る制度改正についても紹介されました。",
-      "whatHappened": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
-      "whatChanged": "また、急増する電子商取引貨物への対応や、少額貨物に係る関税制度・手数料制度の見直しなど、通関・物流実務に影響を及ぼし得る制度改正についても紹介されました。",
-      "relatedThemes": [],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-18T00:30:00.000Z",
-      "firstSeenAt": "2026-12-18T01:02:34.104Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
-          "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html",
-          "source": "財務省"
-        }
-      ]
     }
   ],
   "summary": [
-    "X ポスト 令和9年度における関税率及び関税制度の改正等についての答申 令和8年12月18日 財務大臣 片山 さつき 殿 関税・外国為替等審議会会長 神作 裕之 答申書 令和7年5月14日付財関第486号をもって諮問のあった関税率及び関税制度の改正について、本審議会の意見を下記のとおり答申する。",
-    "この間、中銀総裁が各国で決定を行っていましたからね。",
-    "また、急増する電子商取引貨物への対応や、少額貨物に係る関税制度・手数料制度の見直しなど、通関・物流実務に影響を及ぼし得る制度改正についても紹介されました。"
+    "日本が世銀への信用補完を通じた35億ドルのウクライナ追加支援を実施することを表明した。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
