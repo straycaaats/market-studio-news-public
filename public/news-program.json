@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T19:46:32.122Z",
+  "generatedAt": "2026-12-22T02:55:03.766Z",
   "asOf": "2026-12-22",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 10,
-    "newsMemoryTotal": 1171,
-    "considered": 4,
-    "adoptedCards": 3,
+    "fetchedToday": 12,
+    "newsMemoryTotal": 1173,
+    "considered": 3,
+    "adoptedCards": 2,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-21T19:46:32.122Z"
+      "fetchedAt": "2026-12-22T02:55:03.766Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 64,
-      "added": 0,
-      "fetchedAt": "2026-12-21T19:46:32.122Z"
+      "read": 62,
+      "added": 1,
+      "fetchedAt": "2026-12-22T02:55:03.766Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-21T19:46:32.122Z"
+      "fetchedAt": "2026-12-22T02:55:03.766Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-21T19:46:32.122Z"
+      "added": 1,
+      "fetchedAt": "2026-12-22T02:55:03.766Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-21T19:46:32.122Z",
+      "fetchedAt": "2026-12-22T02:55:03.766Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,90 +89,64 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
   "cards": [
     {
-      "id": "652c0a3034bb8f30777508fefe64c96ca36e4c0ca8f76b2c9c6dd5dcba6191dd",
-      "category": "金融制度・規制",
-      "title": "片山財務大臣が閣議後記者会見を行い、与党の来年度税制改正大綱の見込みや中小企業経営強化税制、賃上げ促進税制、家事支援サービス・ベビーシッター税制の創設などについて言及した。",
-      "summary": "与党の税制改正大綱において、投資インセンティブや賃上げ、子育て環境整備に関連する税制の見直し・新設が行われる見込みとなった。",
-      "whatHappened": "片山財務大臣が閣議後記者会見を行い、与党の来年度税制改正大綱の見込みや中小企業経営強化税制、賃上げ促進税制、家事支援サービス・ベビーシッター税制の創設などについて言及した。",
-      "whatChanged": "与党の税制改正大綱において、投資インセンティブや賃上げ、子育て環境整備に関連する税制の見直し・新設が行われる見込みとなった。",
+      "id": "4ec76e8a69e538d76ef2760dbcbf2f93faaa90d095fdcd2331d2195b9c5528c1",
+      "category": "財政・国債",
+      "title": "流動性供給(第468回)入札",
+      "summary": "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月22日 午前11時50分 8． 募入決定通知日 令和8年12月22日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間",
+      "whatHappened": "流動性供給(第468回)入札",
+      "whatChanged": "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月22日 午前11時50分 8． 募入決定通知日 令和8年12月22日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間",
       "relatedThemes": [
-        "税制改正",
-        "財政政策"
+        "国債・円相場"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-21T08:05:00.000Z",
-      "firstSeenAt": "2026-12-21T18:16:49.185Z",
+      "publishedAt": "2026-12-22T01:30:00.000Z",
+      "firstSeenAt": "2026-12-22T02:55:03.766Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月18日(金曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261218.html",
+          "title": "流動性供給(第468回)入札",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm",
           "source": "財務省"
         }
       ]
     },
     {
-      "id": "0e07f6984be99aeb029cb6cd448d1b21d42f7b2b2271ce9698bca9365a5059ea",
+      "id": "8a308648d73fce67f360e0d4fb42193e4ba7f670f691db325469ab8412705fbb",
       "category": "財政・国債",
-      "title": "第122回国債市場特別参加者会合の議事要旨が公表され、令和9年度国債発行計画に関して理財局からの説明や出席者からの意見交換が行われた。",
-      "summary": "超長期債の現状維持や、2年債を減額して短期国債（T-Bill）の増額を検討する方針などが議論された。",
-      "whatHappened": "第122回国債市場特別参加者会合の議事要旨が公表され、令和9年度国債発行計画に関して理財局からの説明や出席者からの意見交換が行われた。",
-      "whatChanged": "超長期債の現状維持や、2年債を減額して短期国債（T-Bill）の増額を検討する方針などが議論された。",
-      "relatedThemes": [
-        "国債発行計画",
-        "債券市場"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-21T08:00:00.000Z",
-      "firstSeenAt": "2026-12-21T18:16:49.185Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "国債市場特別参加者会合（第122回）議事要旨",
-          "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "3c33a24e960e3e6c9ca282e11977c58de98462e16584ebd5b96a19d2be1d1d38",
-      "category": "財政・国債",
-      "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-      "summary": "実際の勤務形態は採用時に個別に相談のうえ決定します。",
-      "whatHappened": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-      "whatChanged": "実際の勤務形態は採用時に個別に相談のうえ決定します。",
+      "title": "営業毎旬報告（12月20日現在）",
+      "summary": "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円",
+      "whatHappened": "営業毎旬報告（12月20日現在）",
+      "whatChanged": "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円",
       "relatedThemes": [
         "銀行・保険",
-        "小売・消費",
+        "輸出・製造業",
         "国債・円相場"
       ],
       "status": "NEW",
       "source": "日本銀行",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "firstSeenAt": "2026-12-21T18:16:49.185Z",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:55:03.766Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-          "url": "https://www.boj.or.jp/about/recruit/rec261221a.htm",
+          "title": "営業毎旬報告（12月20日現在）",
+          "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
           "source": "日本銀行"
         }
       ]
     }
   ],
   "summary": [
-    "与党の税制改正大綱において、投資インセンティブや賃上げ、子育て環境整備に関連する税制の見直し・新設が行われる見込みとなった。",
-    "超長期債の現状維持や、2年債を減額して短期国債（T-Bill）の増額を検討する方針などが議論された。",
-    "実際の勤務形態は採用時に個別に相談のうえ決定します。"
+    "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月22日 午前11時50分 8． 募入決定通知日 令和8年12月22日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間",
+    "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
