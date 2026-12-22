@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T03:23:11.387Z",
-  "asOf": "2026-12-22",
-  "edition": "EVENING",
-  "heading": "今日の振り返り",
+  "generatedAt": "2026-12-22T16:15:15.615Z",
+  "asOf": "2026-12-23",
+  "edition": "MORNING",
+  "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 13,
-    "newsMemoryTotal": 1174,
-    "considered": 2,
-    "adoptedCards": 1,
+    "fetchedToday": 7,
+    "newsMemoryTotal": 1181,
+    "considered": 7,
+    "adoptedCards": 4,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-22T03:23:11.387Z"
+      "fetchedAt": "2026-12-22T16:15:15.615Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 63,
-      "added": 1,
-      "fetchedAt": "2026-12-22T03:23:11.387Z"
+      "read": 65,
+      "added": 3,
+      "fetchedAt": "2026-12-22T16:15:15.615Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-22T03:23:11.387Z"
+      "fetchedAt": "2026-12-22T16:15:15.615Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-22T03:23:11.387Z"
+      "added": 4,
+      "fetchedAt": "2026-12-22T16:15:15.615Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-22T03:23:11.387Z",
+      "fetchedAt": "2026-12-22T16:15:15.615Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,24 +89,71 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
   "cards": [
+    {
+      "id": "1048ea1f3070537139e58628ab494a4398646135361da766ce693f47a5224837",
+      "category": "財政・国債",
+      "title": "関税・外国為替等審議会 関税分科会（令和8年11月20日開催）議事録",
+      "summary": "X ポスト 開会 令和９年度関税改正検討項目② - 暫定税率の適用期限の見直し・延長 - 少額輸入貨物に係る簡易税率の見直し - 入国者の輸入する加熱式たばこに係る簡易税率の見直し - 特恵関税に係る原産地手続の見直し - とん税・特別とん税の見直しの検討状況 閉会 出席者 関税分科会長 木村 福成",
+      "whatHappened": "関税・外国為替等審議会 関税分科会（令和8年11月20日開催）議事録",
+      "whatChanged": "X ポスト 開会 令和９年度関税改正検討項目② - 暫定税率の適用期限の見直し・延長 - 少額輸入貨物に係る簡易税率の見直し - 入国者の輸入する加熱式たばこに係る簡易税率の見直し - 特恵関税に係る原産地手続の見直し - とん税・特別とん税の見直しの検討状況 閉会 出席者 関税分科会長 木村 福成",
+      "relatedThemes": [
+        "小売・消費",
+        "輸出・製造業",
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-22T04:10:00.000Z",
+      "firstSeenAt": "2026-12-22T16:15:15.615Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "関税・外国為替等審議会 関税分科会（令和8年11月20日開催）議事録",
+          "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "d2da035985d642e44a07c9ba2c351a753b47ccc0ff43e2d91bd14226b14d409f",
+      "category": "財政・国債",
+      "title": "流動性供給(第468回)入札結果",
+      "summary": "X ポスト --> 流動性供給（第468回）入札結果 令和8年12月22日 財務省 本日、入札参加者に対し流動性供給入札について、下記のように募入決定を行いました。",
+      "whatHappened": "流動性供給(第468回)入札結果",
+      "whatChanged": "X ポスト --> 流動性供給（第468回）入札結果 令和8年12月22日 財務省 本日、入札参加者に対し流動性供給入札について、下記のように募入決定を行いました。",
+      "relatedThemes": [
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-22T03:35:00.000Z",
+      "firstSeenAt": "2026-12-22T16:15:15.615Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "流動性供給(第468回)入札結果",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm",
+          "source": "財務省"
+        }
+      ]
+    },
     {
       "id": "4ec76e8a69e538d76ef2760dbcbf2f93faaa90d095fdcd2331d2195b9c5528c1",
       "category": "財政・国債",
-      "title": "財務省が第468回流動性供給入札の実施を通知した",
-      "summary": "発行予定総額約2,500億円の流動性供給入札の概要が示された",
-      "whatHappened": "財務省が第468回流動性供給入札の実施を通知した",
-      "whatChanged": "発行予定総額約2,500億円の流動性供給入札の概要が示された",
+      "title": "流動性供給(第468回)入札",
+      "summary": "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月22日 午前11時50分 8． 募入決定通知日 令和8年12月22日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間",
+      "whatHappened": "流動性供給(第468回)入札",
+      "whatChanged": "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月22日 午前11時50分 8． 募入決定通知日 令和8年12月22日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間",
       "relatedThemes": [
-        "国債",
-        "財務省"
+        "国債・円相場"
       ],
-      "status": "NEW",
+      "status": "FOLLOW_UP",
       "source": "財務省",
       "publishedAt": "2026-12-22T01:30:00.000Z",
       "firstSeenAt": "2026-12-22T02:55:03.766Z",
@@ -118,10 +165,37 @@
           "source": "財務省"
         }
       ]
+    },
+    {
+      "id": "8a308648d73fce67f360e0d4fb42193e4ba7f670f691db325469ab8412705fbb",
+      "category": "財政・国債",
+      "title": "営業毎旬報告（12月20日現在）",
+      "summary": "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円",
+      "whatHappened": "営業毎旬報告（12月20日現在）",
+      "whatChanged": "（別表1） 資産項目中の「国債」の内訳 （単位：千円） 長期国債 507,474,546,614 国庫短期証券 0 （別表2） 「貸出支援基金」の内訳 （単位：千円） 貸出増加を支援するための資金供給 31,680,200,000 合計 31,680,200,000 （別表3） 別表3 （単位：千円",
+      "relatedThemes": [
+        "銀行・保険",
+        "輸出・製造業",
+        "国債・円相場"
+      ],
+      "status": "FOLLOW_UP",
+      "source": "日本銀行",
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:55:03.766Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "営業毎旬報告（12月20日現在）",
+          "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+          "source": "日本銀行"
+        }
+      ]
     }
   ],
   "summary": [
-    "発行予定総額約2,500億円の流動性供給入札の概要が示された"
+    "X ポスト 開会 令和９年度関税改正検討項目② - 暫定税率の適用期限の見直し・延長 - 少額輸入貨物に係る簡易税率の見直し - 入国者の輸入する加熱式たばこに係る簡易税率の見直し - 特恵関税に係る原産地手続の見直し - とん税・特別とん税の見直しの検討状況 閉会 出席者 関税分科会長 木村 福成",
+    "X ポスト --> 流動性供給（第468回）入札結果 令和8年12月22日 財務省 本日、入札参加者に対し流動性供給入札について、下記のように募入決定を行いました。",
+    "5． 応募額一口の金額 1億円又はその整数倍 6． 募入決定の方法 コンベンショナル方式 7． 申込締切日時 令和8年12月22日 午前11時50分 8． 募入決定通知日 令和8年12月22日 連絡・問い合わせ先 理財局国債業務課債務調整係 電話（代表）03(3581)4111（内線5431） 夜間"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
