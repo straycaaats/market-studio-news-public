@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T02:37:15.741Z",
-  "asOf": "2026-12-23",
+  "generatedAt": "2026-12-23T16:02:35.627Z",
+  "asOf": "2026-12-24",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 21,
-    "newsMemoryTotal": 1195,
-    "considered": 1,
-    "adoptedCards": 0,
+    "fetchedToday": 4,
+    "newsMemoryTotal": 1199,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-23T02:37:15.741Z"
+      "fetchedAt": "2026-12-23T16:02:35.627Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 67,
       "added": 0,
-      "fetchedAt": "2026-12-23T02:37:15.741Z"
+      "fetchedAt": "2026-12-23T16:02:35.627Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-23T02:37:15.741Z"
+      "added": 3,
+      "fetchedAt": "2026-12-23T16:02:35.627Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 3,
-      "fetchedAt": "2026-12-23T02:37:15.741Z"
+      "added": 1,
+      "fetchedAt": "2026-12-23T16:02:35.627Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-23T02:37:15.741Z",
+      "fetchedAt": "2026-12-23T16:02:35.627Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,12 +89,39 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [],
-  "summary": [],
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
+  "cards": [
+    {
+      "id": "5e574bccbbf283935fce847cd276b007acfd4b3ebd12d74c82e0389fb86e1f3d",
+      "category": "金融政策・市場",
+      "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+      "summary": "① 指定業種以外（事後報告業種）の事業のみを営んでいる会社 ② 指定業種のうち、いわゆるコア業種以外の事業のみを営んでいる会社 ③ 指定業種のうち、いわゆるコア業種に属する事業を営んでいる会社又は指定技術等を保有している会社 今般、令和８年９月に公布された外為法関係の政省令及び告示の改正に伴う指定業",
+      "whatHappened": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+      "whatChanged": "① 指定業種以外（事後報告業種）の事業のみを営んでいる会社 ② 指定業種のうち、いわゆるコア業種以外の事業のみを営んでいる会社 ③ 指定業種のうち、いわゆるコア業種に属する事業を営んでいる会社又は指定技術等を保有している会社 今般、令和８年９月に公布された外為法関係の政省令及び告示の改正に伴う指定業",
+      "relatedThemes": [
+        "輸出・製造業",
+        "国債・円相場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "firstSeenAt": "2026-12-23T16:02:35.627Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+          "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+          "source": "財務省"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "① 指定業種以外（事後報告業種）の事業のみを営んでいる会社 ② 指定業種のうち、いわゆるコア業種以外の事業のみを営んでいる会社 ③ 指定業種のうち、いわゆるコア業種に属する事業を営んでいる会社又は指定技術等を保有している会社 今般、令和８年９月に公布された外為法関係の政省令及び告示の改正に伴う指定業"
+  ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
