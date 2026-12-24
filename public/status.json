@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-24T15:58:05.304Z",
+  "generatedAt": "2026-12-24T16:39:02.443Z",
   "asOf": "2026-12-25",
   "edition": "MORNING",
   "sourceResults": [
@@ -8,36 +8,36 @@
       "source": "総務省統計局",
       "status": "FETCHED",
       "read": 15,
-      "added": 1,
-      "fetchedAt": "2026-12-24T15:58:05.304Z"
+      "added": 0,
+      "fetchedAt": "2026-12-24T16:39:02.443Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 75,
-      "added": 6,
-      "fetchedAt": "2026-12-24T15:58:05.304Z"
+      "added": 0,
+      "fetchedAt": "2026-12-24T16:39:02.443Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-24T15:58:05.304Z"
+      "fetchedAt": "2026-12-24T16:39:02.443Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 5,
-      "fetchedAt": "2026-12-24T15:58:05.304Z"
+      "added": 0,
+      "fetchedAt": "2026-12-24T16:39:02.443Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-24T15:58:05.304Z",
+      "fetchedAt": "2026-12-24T16:39:02.443Z",
       "error": "HTTP 403"
     }
   ],
@@ -45,13 +45,13 @@
     "fetchedToday": 12,
     "newsMemoryTotal": 1215,
     "considered": 5,
-    "adoptedCards": 3,
+    "adoptedCards": 4,
     "failedSources": 1
   },
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   }
 }
