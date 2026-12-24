@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T02:46:31.038Z",
-  "asOf": "2026-12-24",
+  "generatedAt": "2026-12-24T15:58:05.304Z",
+  "asOf": "2026-12-25",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 8,
-    "newsMemoryTotal": 1203,
-    "considered": 3,
-    "adoptedCards": 2,
+    "fetchedToday": 12,
+    "newsMemoryTotal": 1215,
+    "considered": 5,
+    "adoptedCards": 3,
     "failedSources": 1
   },
   "sourceResults": [
@@ -15,36 +15,36 @@
       "source": "総務省統計局",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-24T02:46:31.038Z"
+      "added": 1,
+      "fetchedAt": "2026-12-24T15:58:05.304Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 69,
-      "added": 0,
-      "fetchedAt": "2026-12-24T02:46:31.038Z"
+      "read": 75,
+      "added": 6,
+      "fetchedAt": "2026-12-24T15:58:05.304Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-24T02:46:31.038Z"
+      "fetchedAt": "2026-12-24T15:58:05.304Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 1,
-      "fetchedAt": "2026-12-24T02:46:31.038Z"
+      "added": 5,
+      "fetchedAt": "2026-12-24T15:58:05.304Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-24T02:46:31.038Z",
+      "fetchedAt": "2026-12-24T15:58:05.304Z",
       "error": "HTTP 403"
     }
   ],
@@ -96,59 +96,83 @@
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
-      "id": "5e574bccbbf283935fce847cd276b007acfd4b3ebd12d74c82e0389fb86e1f3d",
-      "category": "金融政策・市場",
-      "title": "財務省が外為法における対内直接投資等事前届出該当性リストを更新した。",
-      "summary": "外為法関係の政省令及び告示の改正に伴う指定業種の見直しや指定技術等の追加、最新の会社の事業内容等を反映してリストが更新された。",
-      "whatHappened": "財務省が外為法における対内直接投資等事前届出該当性リストを更新した。",
-      "whatChanged": "外為法関係の政省令及び告示の改正に伴う指定業種の見直しや指定技術等の追加、最新の会社の事業内容等を反映してリストが更新された。",
+      "id": "f7b06ac1fb2be0472fe1122ea24713042ac2ad265d41361deaa5d5c10f3acb64",
+      "category": "財政・国債",
+      "title": "片山財務大臣が閣議後記者会見を行い、2027年度与党税制改正大綱における租税特別措置の見直し結果や、同日から始まった大臣折衝について説明した。",
+      "summary": "租特見直しによる約3,000億円の財源確保や、中小向けの賃上げ促進税制などの合意内容が示された。",
+      "whatHappened": "片山財務大臣が閣議後記者会見を行い、2027年度与党税制改正大綱における租税特別措置の見直し結果や、同日から始まった大臣折衝について説明した。",
+      "whatChanged": "租特見直しによる約3,000億円の財源確保や、中小向けの賃上げ促進税制などの合意内容が示された。",
       "relatedThemes": [
-        "外為法",
-        "財務省",
-        "対内直接投資"
+        "税制改正",
+        "予算編成",
+        "財政政策"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "firstSeenAt": "2026-12-23T16:02:35.627Z",
+      "publishedAt": "2026-12-24T04:40:00.000Z",
+      "firstSeenAt": "2026-12-24T15:58:05.304Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
-          "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261222.html",
           "source": "財務省"
         }
       ]
     },
     {
-      "id": "3386947a4f8adf32a3e2131ee898e90ed2a945d0a07b1be87ea4bd4d9a15644e",
+      "id": "c28cda001970f67eeaba810d39e0c107ae85995731bcad851c51474c77ea5375",
       "category": "財政・国債",
-      "title": "財務省が2年利付国債（第492回）の入札発行を実施した。",
-      "summary": "発行予定額2兆8,000億円程度、表面利率年1.9パーセントで2年利付国債の入札が行われた。",
-      "whatHappened": "財務省が2年利付国債（第492回）の入札発行を実施した。",
-      "whatChanged": "発行予定額2兆8,000億円程度、表面利率年1.9パーセントで2年利付国債の入札が行われた。",
+      "title": "財務省が2年利付国債（第492回）の第II非価格競争入札結果を発表した。",
+      "summary": "募入決定額1,087億円、発行価格100円00銭5厘（1.897％）で決定した。",
+      "whatHappened": "財務省が2年利付国債（第492回）の第II非価格競争入札結果を発表した。",
+      "whatChanged": "募入決定額1,087億円、発行価格100円00銭5厘（1.897％）で決定した。",
       "relatedThemes": [
-        "国債",
-        "財務省",
-        "債券入札"
+        "国債入札",
+        "債券市場"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-24T01:30:00.000Z",
-      "firstSeenAt": "2026-12-24T01:59:30.886Z",
+      "publishedAt": "2026-12-24T06:15:00.000Z",
+      "firstSeenAt": "2026-12-24T15:58:05.304Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "2年利付国債（第492回）の入札発行（令和8年12月24日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm",
+          "title": "2年利付国債（第492回）の第II非価格競争入札結果（令和8年12月24日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224a.htm",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "bf3bb7b12cc5fbc62988ab61b84dfbee36f3920805210746ccc5b887279fa128",
+      "category": "財政・国債",
+      "title": "財務省が2年利付国債（第492回）の入札結果を発表した。",
+      "summary": "応募額7兆8,975億円、募入決定額2兆1,236億円、募入平均利回り1.897％などで入札が完了した。",
+      "whatHappened": "財務省が2年利付国債（第492回）の入札結果を発表した。",
+      "whatChanged": "応募額7兆8,975億円、募入決定額2兆1,236億円、募入平均利回り1.897％などで入札が完了した。",
+      "relatedThemes": [
+        "国債入札",
+        "債券市場"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-24T03:35:00.000Z",
+      "firstSeenAt": "2026-12-24T15:58:05.304Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "2年利付国債（第492回）の入札結果（令和8年12月24日入札）",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224.htm",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "外為法関係の政省令及び告示の改正に伴う指定業種の見直しや指定技術等の追加、最新の会社の事業内容等を反映してリストが更新された。",
-    "発行予定額2兆8,000億円程度、表面利率年1.9パーセントで2年利付国債の入札が行われた。"
+    "租特見直しによる約3,000億円の財源確保や、中小向けの賃上げ促進税制などの合意内容が示された。",
+    "募入決定額1,087億円、発行価格100円00銭5厘（1.897％）で決定した。",
+    "応募額7兆8,975億円、募入決定額2兆1,236億円、募入平均利回り1.897％などで入札が完了した。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
