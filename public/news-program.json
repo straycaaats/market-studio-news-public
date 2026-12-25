@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T17:11:50.492Z",
+  "generatedAt": "2026-12-25T01:56:46.596Z",
   "asOf": "2026-12-25",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 12,
-    "newsMemoryTotal": 1215,
-    "considered": 5,
-    "adoptedCards": 3,
+    "fetchedToday": 31,
+    "newsMemoryTotal": 1234,
+    "considered": 9,
+    "adoptedCards": 6,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-24T17:11:50.492Z"
+      "fetchedAt": "2026-12-25T01:56:46.596Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 75,
       "added": 0,
-      "fetchedAt": "2026-12-24T17:11:50.492Z"
+      "fetchedAt": "2026-12-25T01:56:46.596Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-24T17:11:50.492Z"
+      "added": 5,
+      "fetchedAt": "2026-12-25T01:56:46.596Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-24T17:11:50.492Z"
+      "added": 14,
+      "fetchedAt": "2026-12-25T01:56:46.596Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-24T17:11:50.492Z",
+      "fetchedAt": "2026-12-25T01:56:46.596Z",
       "error": "HTTP 403"
     }
   ],
@@ -96,83 +96,154 @@
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
-      "id": "f7b06ac1fb2be0472fe1122ea24713042ac2ad265d41361deaa5d5c10f3acb64",
+      "id": "8960114069e078b430ca350391387109d75d54a73805ed3c572e5e99cf2378c6",
       "category": "財政・国債",
-      "title": "片山財務大臣が閣議後記者会見を行い、2027年度与党税制改正大綱における租税特別措置の見直しや予算編成に向けた大臣折衝について説明した。",
-      "summary": "税制改正大綱における見直し対象47件のうち32件の廃止・縮減が決まり、法人税関係では約88％が対象となった。また見直しによる約3,000億円のプラスの財源が示された。",
-      "whatHappened": "片山財務大臣が閣議後記者会見を行い、2027年度与党税制改正大綱における租税特別措置の見直しや予算編成に向けた大臣折衝について説明した。",
-      "whatChanged": "税制改正大綱における見直し対象47件のうち32件の廃止・縮減が決まり、法人税関係では約88％が対象となった。また見直しによる約3,000億円のプラスの財源が示された。",
+      "title": "令和9年度予算政府案が閣議決定された。",
+      "summary": "令和9年度予算の一般会計歳入歳出概算や各省庁の予算フレームが示された。",
+      "whatHappened": "令和9年度予算政府案が閣議決定された。",
+      "whatChanged": "令和9年度予算の一般会計歳入歳出概算や各省庁の予算フレームが示された。",
+      "relatedThemes": [
+        "政府予算",
+        "財政政策"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-25T00:46:00.000Z",
+      "firstSeenAt": "2026-12-25T01:56:46.596Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "令和９年度予算政府案",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "beb9463a91f7cef262458677c8d411908d54ceb999d7ba3c939ede6ecd01be5b",
+      "category": "財政・国債",
+      "title": "令和9年度財務省所管予算概算が決まった。",
+      "summary": "所管一般会計の予算概算総額が40兆6,740億円となり、国債費が34兆6,657億円となった。",
+      "whatHappened": "令和9年度財務省所管予算概算が決まった。",
+      "whatChanged": "所管一般会計の予算概算総額が40兆6,740億円となり、国債費が34兆6,657億円となった。",
+      "relatedThemes": [
+        "財務省予算",
+        "国債費"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-25T01:40:00.000Z",
+      "firstSeenAt": "2026-12-25T01:56:46.596Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "令和９年度財務省所管予算概算が決まりました",
+          "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "18c04016355b63718a5507fd215fd62f180f18bd93901bc39b86b7f1f4c64181",
+      "category": "財政・国債",
+      "title": "令和9年1月1日以降適用される財政融資資金預託金利が公表された。",
+      "summary": "預託の約定期間に応じた新しい利率が適用されることになった。",
+      "whatHappened": "令和9年1月1日以降適用される財政融資資金預託金利が公表された。",
+      "whatChanged": "預託の約定期間に応じた新しい利率が適用されることになった。",
+      "relatedThemes": [
+        "財政融資資金",
+        "金利"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-25T00:30:00.000Z",
+      "firstSeenAt": "2026-12-25T01:56:46.596Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "財政融資資金預託金利（令和9年1月1日以降適用）",
+          "url": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/yotaku20261225.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "59409cfebd07e9be502536a48323d2a2a71a9ea59f53522b247d67577e421c1c",
+      "category": "財政・国債",
+      "title": "令和9年1月1日以降適用される財政融資資金貸付金利が公表された。",
+      "summary": "貸付期間及び据置期間に応じた新しい利率が適用されることになった。",
+      "whatHappened": "令和9年1月1日以降適用される財政融資資金貸付金利が公表された。",
+      "whatChanged": "貸付期間及び据置期間に応じた新しい利率が適用されることになった。",
+      "relatedThemes": [
+        "財政融資資金",
+        "貸付金利"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-25T00:30:00.000Z",
+      "firstSeenAt": "2026-12-25T01:56:46.596Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "財政融資資金貸付金利（令和9年1月1日以降適用）",
+          "url": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/kashi20261225.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "9c9b0ac79e895dec2f297746db0f610e268437a0306413a41d6f945a276b94f5",
+      "category": "財政・国債",
+      "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決定した。",
+      "summary": "追加額7兆846億円、修正減少額1兆2,214億円となり、防衛力強化資金への繰入などが計上された。",
+      "whatHappened": "令和8年度財務省所管一般会計補正予算（第2号）概算が決定した。",
+      "whatChanged": "追加額7兆846億円、修正減少額1兆2,214億円となり、防衛力強化資金への繰入などが計上された。",
+      "relatedThemes": [
+        "補正予算",
+        "財政政策"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-25T01:40:00.000Z",
+      "firstSeenAt": "2026-12-25T01:56:46.596Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
+          "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
+          "source": "財務省"
+        }
+      ]
+    },
+    {
+      "id": "10ea6b7fe747ae98dbb697bc1a4299fe4595b170dfdb864f1ae50b1d068a66ea",
+      "category": "財政・国債",
+      "title": "税制改正の概要や関連資料が更新・公開された。",
+      "summary": "令和9年度の税制改正大綱や飲食料品に係る消費税率の臨時的な引下げに関する情報などが提示された。",
+      "whatHappened": "税制改正の概要や関連資料が更新・公開された。",
+      "whatChanged": "令和9年度の税制改正大綱や飲食料品に係る消費税率の臨時的な引下げに関する情報などが提示された。",
       "relatedThemes": [
         "税制改正",
-        "予算編成",
-        "租税特別措置"
+        "消費税"
       ],
       "status": "NEW",
       "source": "財務省",
-      "publishedAt": "2026-12-24T04:40:00.000Z",
-      "firstSeenAt": "2026-12-24T15:58:05.304Z",
+      "publishedAt": "2026-12-25T00:47:00.000Z",
+      "firstSeenAt": "2026-12-25T01:56:46.596Z",
       "contentStatus": "VERIFIED_TEXT",
       "links": [
         {
-          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
-          "url": "https://www.mof.go.jp/public_relations/conference/my20261222.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "c28cda001970f67eeaba810d39e0c107ae85995731bcad851c51474c77ea5375",
-      "category": "財政・国債",
-      "title": "財務省が2年利付国債（第492回）の第Ⅱ非価格競争入札の募入決定を行った。",
-      "summary": "第Ⅱ非価格競争入札における募入決定額は1,087億円、発行価格は100円00銭5厘となった。",
-      "whatHappened": "財務省が2年利付国債（第492回）の第Ⅱ非価格競争入札の募入決定を行った。",
-      "whatChanged": "第Ⅱ非価格競争入札における募入決定額は1,087億円、発行価格は100円00銭5厘となった。",
-      "relatedThemes": [
-        "国債入札",
-        "財務省"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-24T06:15:00.000Z",
-      "firstSeenAt": "2026-12-24T15:58:05.304Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "2年利付国債（第492回）の第II非価格競争入札結果（令和8年12月24日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224a.htm",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "bf3bb7b12cc5fbc62988ab61b84dfbee36f3920805210746ccc5b887279fa128",
-      "category": "財政・国債",
-      "title": "財務省が2年利付国債（第492回）の価格競争入札、非競争入札、国債市場特別参加者・第Ⅰ非価格競争入札の募入決定を行った。",
-      "summary": "2年利付国債（第492回）の入札が実施され、価格競争入札の応募額は7兆8,975億円、募入決定額は2兆1,236億円、募入平均価格は100円00銭5厘（募入平均利回り1.897％）となった。",
-      "whatHappened": "財務省が2年利付国債（第492回）の価格競争入札、非競争入札、国債市場特別参加者・第Ⅰ非価格競争入札の募入決定を行った。",
-      "whatChanged": "2年利付国債（第492回）の入札が実施され、価格競争入札の応募額は7兆8,975億円、募入決定額は2兆1,236億円、募入平均価格は100円00銭5厘（募入平均利回り1.897％）となった。",
-      "relatedThemes": [
-        "国債入札",
-        "財務省"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-24T03:35:00.000Z",
-      "firstSeenAt": "2026-12-24T15:58:05.304Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "2年利付国債（第492回）の入札結果（令和8年12月24日入札）",
-          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224.htm",
+          "title": "税制改正の概要",
+          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/index.html",
           "source": "財務省"
         }
       ]
     }
   ],
   "summary": [
-    "税制改正大綱における見直し対象47件のうち32件の廃止・縮減が決まり、法人税関係では約88％が対象となった。また見直しによる約3,000億円のプラスの財源が示された。",
-    "第Ⅱ非価格競争入札における募入決定額は1,087億円、発行価格は100円00銭5厘となった。",
-    "2年利付国債（第492回）の入札が実施され、価格競争入札の応募額は7兆8,975億円、募入決定額は2兆1,236億円、募入平均価格は100円00銭5厘（募入平均利回り1.897％）となった。"
+    "令和9年度予算の一般会計歳入歳出概算や各省庁の予算フレームが示された。",
+    "所管一般会計の予算概算総額が40兆6,740億円となり、国債費が34兆6,657億円となった。",
+    "預託の約定期間に応じた新しい利率が適用されることになった。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
