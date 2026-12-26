@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T17:11:36.710Z",
+  "generatedAt": "2026-12-26T01:52:07.391Z",
   "asOf": "2026-12-26",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
     "fetchedToday": 17,
     "newsMemoryTotal": 1257,
-    "considered": 10,
-    "adoptedCards": 6,
+    "considered": 1,
+    "adoptedCards": 0,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-25T17:11:36.710Z"
+      "fetchedAt": "2026-12-26T01:52:07.391Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 82,
       "added": 0,
-      "fetchedAt": "2026-12-25T17:11:36.710Z"
+      "fetchedAt": "2026-12-26T01:52:07.391Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-25T17:11:36.710Z"
+      "fetchedAt": "2026-12-26T01:52:07.391Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-25T17:11:36.710Z"
+      "fetchedAt": "2026-12-26T01:52:07.391Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-25T17:11:36.710Z",
+      "fetchedAt": "2026-12-26T01:52:07.391Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,161 +94,7 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [
-    {
-      "id": "25191cdf86533c766530f6f150a885f4e72caf6b97e4ffcc2078b400ad90a4c7",
-      "category": "物価・金利",
-      "title": "日本銀行が企業物価指数の2025年基準改定に関する最終案を公表し、2027年央を目途に移行する予定を示した。",
-      "summary": "2025年基準への移行スケジュールの最終案が示された。",
-      "whatHappened": "日本銀行が企業物価指数の2025年基準改定に関する最終案を公表し、2027年央を目途に移行する予定を示した。",
-      "whatChanged": "2025年基準への移行スケジュールの最終案が示された。",
-      "relatedThemes": [
-        "日本銀行",
-        "企業物価指数",
-        "経済指標"
-      ],
-      "status": "NEW",
-      "source": "日本銀行",
-      "publishedAt": "2026-12-25T05:00:00.000Z",
-      "firstSeenAt": "2026-12-25T16:01:38.698Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "（論文）企業物価指数・2025年基準改定の最終案",
-          "url": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
-          "source": "日本銀行"
-        }
-      ]
-    },
-    {
-      "id": "8960114069e078b430ca350391387109d75d54a73805ed3c572e5e99cf2378c6",
-      "category": "財政・国債",
-      "title": "財務省が令和9年度予算政府案および関連資料を公表した。",
-      "summary": "令和9年度予算の政府案が決定・公開された。",
-      "whatHappened": "財務省が令和9年度予算政府案および関連資料を公表した。",
-      "whatChanged": "令和9年度予算の政府案が決定・公開された。",
-      "relatedThemes": [
-        "財務省",
-        "国家予算",
-        "財政政策"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-25T00:46:00.000Z",
-      "firstSeenAt": "2026-12-25T01:56:46.596Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和９年度予算政府案",
-          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "beb9463a91f7cef262458677c8d411908d54ceb999d7ba3c939ede6ecd01be5b",
-      "category": "財政・国債",
-      "title": "財務省所管一般会計の令和9年度予算概算の総額が40兆6,740億円となった。",
-      "summary": "財務省所管の令和9年度予算概算総額が対前年度比7兆624億円の増加となった。",
-      "whatHappened": "財務省所管一般会計の令和9年度予算概算の総額が40兆6,740億円となった。",
-      "whatChanged": "財務省所管の令和9年度予算概算総額が対前年度比7兆624億円の増加となった。",
-      "relatedThemes": [
-        "財務省",
-        "予算概算",
-        "国債費"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-25T01:40:00.000Z",
-      "firstSeenAt": "2026-12-25T01:56:46.596Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和９年度財務省所管予算概算が決まりました",
-          "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20261225.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "9c9b0ac79e895dec2f297746db0f610e268437a0306413a41d6f945a276b94f5",
-      "category": "財政・国債",
-      "title": "令和8年度財務省所管一般会計補正予算（第2号）の概算が決定され、追加額7兆846億円などとなった。",
-      "summary": "令和8年度第2号補正予算の概算がまとまった。",
-      "whatHappened": "令和8年度財務省所管一般会計補正予算（第2号）の概算が決定され、追加額7兆846億円などとなった。",
-      "whatChanged": "令和8年度第2号補正予算の概算がまとまった。",
-      "relatedThemes": [
-        "財務省",
-        "補正予算",
-        "財政政策"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-25T01:40:00.000Z",
-      "firstSeenAt": "2026-12-25T01:56:46.596Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和8年度財務省所管一般会計補正予算（第2号）概算が決まりました",
-          "url": "https://www.mof.go.jp/about_mof/mof_budget/budget/fy2026/hosei2_20261225.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "d6ee43e5ae7b429ca0971bd7cfbd666deaa575141d0d6751a12e6c0b815c909e",
-      "category": "財政・国債",
-      "title": "財務省が令和8年度一般会計補正予算（第2号）に関するフレームや概要資料を公表した。",
-      "summary": "令和8年度補正予算（第2号）の関連文書が公開された。",
-      "whatHappened": "財務省が令和8年度一般会計補正予算（第2号）に関するフレームや概要資料を公表した。",
-      "whatChanged": "令和8年度補正予算（第2号）の関連文書が公開された。",
-      "relatedThemes": [
-        "財務省",
-        "補正予算"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-25T00:45:00.000Z",
-      "firstSeenAt": "2026-12-25T01:56:46.596Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "令和８年度補正予算（第２号）",
-          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2026/20261225.html",
-          "source": "財務省"
-        }
-      ]
-    },
-    {
-      "id": "10ea6b7fe747ae98dbb697bc1a4299fe4595b170dfdb864f1ae50b1d068a66ea",
-      "category": "財政・国債",
-      "title": "財務省が税制改正の大綱や関連する概要などの情報を更新・公表した。",
-      "summary": "税制改正に関する文書が公開された。",
-      "whatHappened": "財務省が税制改正の大綱や関連する概要などの情報を更新・公表した。",
-      "whatChanged": "税制改正に関する文書が公開された。",
-      "relatedThemes": [
-        "財務省",
-        "税制改正",
-        "税金"
-      ],
-      "status": "FOLLOW_UP",
-      "source": "財務省",
-      "publishedAt": "2026-12-25T00:47:00.000Z",
-      "firstSeenAt": "2026-12-25T01:56:46.596Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "税制改正の概要",
-          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/index.html",
-          "source": "財務省"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "2025年基準への移行スケジュールの最終案が示された。",
-    "令和9年度予算の政府案が決定・公開された。",
-    "財務省所管の令和9年度予算概算総額が対前年度比7兆624億円の増加となった。"
-  ],
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
