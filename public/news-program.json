@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T02:14:11.873Z",
-  "asOf": "2026-12-28",
+  "generatedAt": "2026-12-28T19:29:30.747Z",
+  "asOf": "2026-12-29",
   "edition": "MORNING",
   "heading": "今日見る材料",
   "counts": {
-    "fetchedToday": 8,
-    "newsMemoryTotal": 1265,
-    "considered": 1,
-    "adoptedCards": 0,
+    "fetchedToday": 7,
+    "newsMemoryTotal": 1272,
+    "considered": 2,
+    "adoptedCards": 1,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-28T02:14:11.873Z"
+      "fetchedAt": "2026-12-28T19:29:30.747Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
-      "read": 76,
+      "read": 73,
       "added": 0,
-      "fetchedAt": "2026-12-28T02:14:11.873Z"
+      "fetchedAt": "2026-12-28T19:29:30.747Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
-      "added": 0,
-      "fetchedAt": "2026-12-28T02:14:11.873Z"
+      "added": 6,
+      "fetchedAt": "2026-12-28T19:29:30.747Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 0,
-      "fetchedAt": "2026-12-28T02:14:11.873Z"
+      "added": 1,
+      "fetchedAt": "2026-12-28T19:29:30.747Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-28T02:14:11.873Z",
+      "fetchedAt": "2026-12-28T19:29:30.747Z",
       "error": "HTTP 403"
     }
   ],
@@ -94,7 +94,33 @@
     "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
   "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [],
-  "summary": [],
+  "cards": [
+    {
+      "id": "755e2afda81c4ac959084f6be65202adf8e71efc1b459e7e430d36ae81a539e1",
+      "category": "政策・公式発表",
+      "title": "財務省がウェブサイトにおけるプライバシーポリシーを改定した。",
+      "summary": "プライバシーポリシーが改定された。",
+      "whatHappened": "財務省がウェブサイトにおけるプライバシーポリシーを改定した。",
+      "whatChanged": "プライバシーポリシーが改定された。",
+      "relatedThemes": [
+        "政府方針"
+      ],
+      "status": "NEW",
+      "source": "財務省",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "firstSeenAt": "2026-12-28T19:29:30.747Z",
+      "contentStatus": "VERIFIED_TEXT",
+      "links": [
+        {
+          "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+          "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
+          "source": "財務省"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    "プライバシーポリシーが改定された。"
+  ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
