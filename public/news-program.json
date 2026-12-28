@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:12:42.240Z",
+  "generatedAt": "2026-12-28T20:44:15.298Z",
   "asOf": "2026-12-29",
   "edition": "MORNING",
   "heading": "今日見る材料",
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-28T20:12:42.240Z"
+      "fetchedAt": "2026-12-28T20:44:15.298Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 73,
       "added": 0,
-      "fetchedAt": "2026-12-28T20:12:42.240Z"
+      "fetchedAt": "2026-12-28T20:44:15.298Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-28T20:12:42.240Z"
+      "fetchedAt": "2026-12-28T20:44:15.298Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2026-12-28T20:12:42.240Z"
+      "fetchedAt": "2026-12-28T20:44:15.298Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-28T20:12:42.240Z",
+      "fetchedAt": "2026-12-28T20:44:15.298Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,20 +89,23 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": false,
+    "used": true,
     "model": "gemini-3.5-flash-lite",
-    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Unexpected token ']', ...\"\"行政\", ] } ]\" is not valid JSON"
+    "mode": "GEMINI_GROUNDED_EDITORIAL"
   },
-  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Unexpected token ']', ...\"\"行政\", ] } ]\" is not valid JSON",
+  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
   "cards": [
     {
       "id": "755e2afda81c4ac959084f6be65202adf8e71efc1b459e7e430d36ae81a539e1",
       "category": "政策・公式発表",
-      "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
-      "summary": "また、古い情報を解除し新しい情報を登録することにより何時でも情報の変更・訂正が可能です。",
-      "whatHappened": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
-      "whatChanged": "また、古い情報を解除し新しい情報を登録することにより何時でも情報の変更・訂正が可能です。",
-      "relatedThemes": [],
+      "title": "財務省がウェブサイトのプライバシーポリシーを改定した。",
+      "summary": "サイトにおける情報収集や利用目的、安全確保等の規定が示された。",
+      "whatHappened": "財務省がウェブサイトのプライバシーポリシーを改定した。",
+      "whatChanged": "サイトにおける情報収集や利用目的、安全確保等の規定が示された。",
+      "relatedThemes": [
+        "政府・行政",
+        "プライバシーポリシー"
+      ],
       "status": "NEW",
       "source": "財務省",
       "publishedAt": "2026-12-28T08:00:00.000Z",
@@ -118,7 +121,7 @@
     }
   ],
   "summary": [
-    "また、古い情報を解除し新しい情報を登録することにより何時でも情報の変更・訂正が可能です。"
+    "サイトにおける情報収集や利用目的、安全確保等の規定が示された。"
   ],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
