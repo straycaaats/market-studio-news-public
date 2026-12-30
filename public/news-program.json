@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:38:56.597Z",
+  "generatedAt": "2026-12-30T17:11:06.150Z",
   "asOf": "2026-12-31",
   "edition": "MORNING",
   "heading": "今日見る材料",
@@ -7,7 +7,7 @@
     "fetchedToday": 1,
     "newsMemoryTotal": 1275,
     "considered": 2,
-    "adoptedCards": 1,
+    "adoptedCards": 0,
     "failedSources": 1
   },
   "sourceResults": [
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-30T16:38:56.597Z"
+      "fetchedAt": "2026-12-30T17:11:06.150Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 72,
       "added": 0,
-      "fetchedAt": "2026-12-30T16:38:56.597Z"
+      "fetchedAt": "2026-12-30T17:11:06.150Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2026-12-30T16:38:56.597Z"
+      "fetchedAt": "2026-12-30T17:11:06.150Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
-      "added": 1,
-      "fetchedAt": "2026-12-30T16:38:56.597Z"
+      "added": 0,
+      "fetchedAt": "2026-12-30T17:11:06.150Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2026-12-30T16:38:56.597Z",
+      "fetchedAt": "2026-12-30T17:11:06.150Z",
       "error": "HTTP 403"
     }
   ],
@@ -89,40 +89,12 @@
   ],
   "aiStatus": {
     "configured": true,
-    "used": true,
+    "used": false,
     "model": "gemini-3.5-flash-lite",
-    "mode": "GEMINI_GROUNDED_EDITORIAL"
+    "mode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503"
   },
-  "summaryMode": "GEMINI_GROUNDED_EDITORIAL",
-  "cards": [
-    {
-      "id": "639872b0274e421cd02d73c7bee0d4e44b333eba87cee207a1bfe655e68ddd9a",
-      "category": "金融政策・市場",
-      "title": "財務省は令和8年11月27日から12月28日までの外国為替平衡操作の実施状況を発表した。",
-      "summary": "同期間における外国為替平衡操作額が0円であることが公表された。",
-      "whatHappened": "財務省は令和8年11月27日から12月28日までの外国為替平衡操作の実施状況を発表した。",
-      "whatChanged": "同期間における外国為替平衡操作額が0円であることが公表された。",
-      "relatedThemes": [
-        "為替",
-        "財務省",
-        "外国為替平衡操作"
-      ],
-      "status": "NEW",
-      "source": "財務省",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "firstSeenAt": "2026-12-30T16:38:56.597Z",
-      "contentStatus": "VERIFIED_TEXT",
-      "links": [
-        {
-          "title": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
-          "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
-          "source": "財務省"
-        }
-      ]
-    }
-  ],
-  "summary": [
-    "同期間における外国為替平衡操作額が0円であることが公表された。"
-  ],
+  "summaryMode": "RULE_BASED_AFTER_GEMINI_FAILURE:Gemini HTTP 503",
+  "cards": [],
+  "summary": [],
   "qualityNote": "NEWS MEMORYへの保存と表示用編集を分離。公式本文を確認できない情報は、見出し以上に補完しない。株価予想・売買推奨は行わない。"
 }
