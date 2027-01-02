@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:17:08.139Z",
+  "generatedAt": "2027-01-02T02:45:35.556Z",
   "asOf": "2027-01-02",
   "edition": "MORNING",
   "heading": "今日見る材料",
@@ -16,35 +16,35 @@
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2027-01-02T02:17:08.139Z"
+      "fetchedAt": "2027-01-02T02:45:35.556Z"
     },
     {
       "source": "日本銀行",
       "status": "FETCHED",
       "read": 70,
       "added": 0,
-      "fetchedAt": "2027-01-02T02:17:08.139Z"
+      "fetchedAt": "2027-01-02T02:45:35.556Z"
     },
     {
       "source": "金融庁",
       "status": "FETCHED",
       "read": 15,
       "added": 0,
-      "fetchedAt": "2027-01-02T02:17:08.139Z"
+      "fetchedAt": "2027-01-02T02:45:35.556Z"
     },
     {
       "source": "財務省",
       "status": "FETCHED",
       "read": 100,
       "added": 0,
-      "fetchedAt": "2027-01-02T02:17:08.139Z"
+      "fetchedAt": "2027-01-02T02:45:35.556Z"
     },
     {
       "source": "経済産業省",
       "status": "FAILED",
       "read": 0,
       "added": 0,
-      "fetchedAt": "2027-01-02T02:17:08.139Z",
+      "fetchedAt": "2027-01-02T02:45:35.556Z",
       "error": "HTTP 403"
     }
   ],
